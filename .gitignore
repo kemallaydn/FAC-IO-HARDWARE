@@ -1,14 +1,8 @@
-# KiCad generated artifacts
-*-backups/
-*.lck
-*.kicad_prl
-_autosave-*
-# Local build outputs
-build/
-dist/
-.pio/
 .DS_Store
-
-# ESP-IDF generated local outputs
-firmware/managed_components/
-firmware/sdkconfig.fac_io_c3_security_test
+*.kicad_prl
+*.kicad_pro.lck
+*.kicad_sch.lck
+*.kicad_pcb.lck
+firmware/build/
+firmware/.pio/
+__pycache__/

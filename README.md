@@ -1,34 +1,19 @@
-# FAC-IO Mini V1 — Ethernet Barrier Relay Controller
+# FAC-IO Ethernet IO Kartı
 
-Status: **Integrated engineering draft. NOT production-ready.** KiCad 10.0.8 ERC/DRC and schematic parity currently pass; sourcing, mechanical, supplier, independent review, and first-article gates remain open.
+Durum: **Şema ve yönlendirilmiş PCB taslağı mevcut; ERC 0 hata/uyarı, PCB DRC 0 kural ihlali verdi. PCB'de 6 açık bağlantı kaldığı için üretim paketi hazır değil.**
 
-FAC-IO is an Ethernet-connected, programmable dry-contact relay controller for integration with our own license-plate recognition/access-control software. It is **not** a barrier motor driver.
+Ürün hedefi, FAC Access/LPR yazılımından Ethernet üzerinden komut alan ve bariyer OPEN/CLOSE için iki bağımsız kuru-kontak röle darbesi veren kendi PCB'mizdir. Ayrı geliştirme kartı kullanılmayacak; MCU, Ethernet devresi ve röleler nihai karta doğrudan yerleştirilecek.
 
-## V1 scope
-- ESP32-C3-WROOM-02-N4 in current DRAFT BOM (GPIO/USB and antenna placement still require physical review)
-- WIZnet WIZ850io (W5500 + PHY + magnetics + RJ45) as a plug-in module on two host sockets
-- 2 independent, normally-open / common / normally-closed dry-contact relay outputs
-- 12 V DC input, regulated 3.3 V logic supply
-- USB programming/debug interface, BOOT/RESET recovery access
-- Power, link and relay indicators; four mounting holes
-- Firmware source contains DHCP and an HMAC-authenticated fixed-pulse command path; a host signer/client exists, but LPR integration, Secure Boot/flash-encryption production build and target verification are incomplete, so command service remains fail-closed in the current build
-- Two independent hardware one-shots nominally limit OPEN/CLOSE relay pulses to about 503 ms; tolerance and fail-safe behavior still require first-article validation
-- Optional future PoE; **not included** in V1
-- RS232, RS485 and legacy Nöron protocol **not required** in V1
+- Sabit işlevsel gereksinimler: `docs/requirements.md`
+- Seçilen mimari ve başlangıç MPN'leri: `hardware/component-selection-v2.md`
+- Mimari: `hardware/architecture.md`
+- Doğrulama ve üretim kapısı: `docs/validation.md`
+- Güncel aşama: `PROJECT_STATUS.md`
+- Yönlendirilmiş PCB taslağı: `hardware/pcb-draft/DRAFT-FAC-IO-Ethernet-2relay-connected.kicad_pcb`; 2 bakır katman ve GND dolguları var. Dört GND ada bağlantısı, `OPEN_REQ` ve TPS54302 `BUCK_EN` bağlantısı açık.
+- Güncel 3B önizleme: `hardware/pcb-draft/DRAFT-FAC-IO-Ethernet-2relay-routed-3d.png`; bu görüntüde izler görünür, kart üretim onayı değildir.
+- Güncel DRC: `hardware/pcb-draft/DRAFT-FAC-IO-Ethernet-2relay-connected-drc.txt`; 0 kural ihlali, 6 bağlantısız öğe.
+- Seçili parça yerleşimi/3B önizleme: `hardware/mechanical-sizing/DRAFT-FAC-IO-Ethernet-2relay-selected-v1-3d.png` ve kaynak PCB `hardware/mechanical-sizing/DRAFT-FAC-IO-Ethernet-2relay-selected-v1.kicad_pcb` (mekanik taslaktır; şema, net, route yoktur; üretim için kullanılamaz)
+- Elektrik şeması taslağı ve PDF: `hardware/schematic-draft/DRAFT-FAC-IO-Ethernet-2relay.kicad_sch` / `hardware/schematic-draft/DRAFT-FAC-IO-Ethernet-2relay.pdf`; KiCad netlist: `hardware/schematic-draft/netlist.xml`; ERC: `hardware/schematic-draft/erc.txt`. ERC'nin temiz olması PCB bağlantılarının veya üretim uygunluğunun onayı değildir.
+- Teknik bariyer referansı: `IOKART_KULLANİM_PROTOKOL_TR (1).pdf`
 
-## System flow
-LPR service -> authenticated LAN command -> FAC-IO -> timed dry-contact closure -> barrier controller OPEN or CLOSE input.
-
-The dry-contact output must be wired only to the barrier controller's documented command input, **never directly to the motor or mains**. Each channel uses a fixed hardware one-shot (about 503 ms nominal from the current timer/resistor values); firmware cannot extend or configure the relay pulse. The full pulse tolerance and first-article maximum still require verification.
-
-Hikvision's 42-Series brochure identifies the third-party command interfaces as **Rising Control ±** and **Falling Control ±**; it does not substantiate controller terminal numbers such as J4/J5. Wire each isolated relay COM/NO pair only across the matching, physically labelled command pair. Hikvision states that closing accepts pulsed signals only and a continuous closing signal can lock the barrier. The independent hardware one-shot bounds both outputs, but the nominal 503 ms pulse and its maximum tolerance must be verified on the exact controller revision before connection. Do not connect FAC-IO power or ground to these pairs. Never connect to mains, motor or traffic-light terminals. ([Hikvision 42-Series brochure](https://www.hikvision.com/content/dam/hikvision/en/brochures-download/product-brochures/Leaflet--Barrier-Gate-42-Series.pdf))
-
-## Repository layout
-- `docs/requirements.md`: engineering requirements and open decisions
-- `docs/validation.md`: verification and acceptance plan
-- `hardware/`: integrated KiCad schematic, PCB and local footprints
-- `manufacturing/`: draft Gerber, Excellon, BOM, positions and validation artifacts
-- `firmware/`: ESP32-C3/W5500 candidate firmware, protocol/security implementation and host tests; development target build passes, while production-secure build and first-article validation remain open
-
-## Manufacturing release rule
-The current-source bare-board review bundle is `manufacturing/REVIEW-2026-11-10-DRAFT/`; it contains fresh Gerber/Excellon outputs, current ERC/DRC reports, a preview and hashes. It includes `release/NOT-APPROVED.txt` and is not approved for fabrication. The package gate with `--root` currently reports only the missing independent approval file. CAM/stackup and drill/slot acceptance, Robotistan pricing/acceptance, module/header fit, independent electrical review and first-article tests remain open. `manufacturing/release_check.py` is the release gate.
+Önceki CAD, firmware, imalat paketleri ve raporlar çalışma ağacından kaldırıldı. Git depo metaverisi tutuluyor; yeni tasarım geçmiş dosyalara dayanmayacak.

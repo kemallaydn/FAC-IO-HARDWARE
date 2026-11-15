@@ -1,0 +1,54 @@
+** Drc report for DRAFT-FAC-IO-Ethernet-2relay-placement-v2.kicad_pcb **
+** Created on 2026-11-14T17:30:28 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 12 DRC violations **
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(54.8600 mm, 13.6500 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(54.8600 mm, 14.7500 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(55.4100 mm, 13.1000 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(55.4100 mm, 14.2000 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(55.4100 mm, 15.3000 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(55.9600 mm, 13.6500 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(55.9600 mm, 14.7500 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(56.5100 mm, 13.1000 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(56.5100 mm, 14.2000 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(56.5100 mm, 15.3000 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(57.0600 mm, 13.6500 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(57.0600 mm, 14.7500 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

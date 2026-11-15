@@ -1,0 +1,45 @@
+# FAC-IO ilk parça seçimi — 2026-11-14
+
+Durum: **Mimari ve başlangıç MPN'leri seçildi; şema, footprint eşleşmesi ve ilk kart doğrulaması tamamlanmadı. Üretime gönderilemez.**
+
+## Karar
+
+İki bağımsız, Ethernet kontrollü kuru-kontak OPEN/CLOSE çıkışı için düşük maliyetli 2 katman kart hedefleniyor. Besleme, bariyerin içinden alınmayacak; kart ayrı, regüleli 12 V DC SELV adaptörle çalışacak.
+
+| İşlev | Seçilen parça | Gerekçe / uygulama |
+|---|---|---|
+| MCU | Espressif **ESP32-C3FH4X**, QFN-32 5×5 mm; LCSC C39731285 | Antenli hazır modül yerine çıplak MCU; 4 MB dahili flash, Ethernet için Wi-Fi kullanılmayacak. 40 MHz kristal, reset/boot, USB programlama ve üretici referans devresindeki pasifler şemaya eklenecek. |
+| Ethernet | WIZnet **W5500**, LQFP-48; LCSC C32843 | 10/100 Ethernet denetleyicisi, MCU'ya SPI. WIZnet referans şeması ve güç/analog yerleşim kuralları esas alınacak. |
+| RJ45 + manyetik | Hanrun **HR911105A**, LCSC C12074 | 10/100 MagJack; ayrı magnetik modül yerine tek konnektör. Pin/manyetik topolojisi bu MPN'nin veri sayfasından şemaya aktarılacak; başka MagJack ile footprint ortak sayılmayacak. |
+| Donanımsal darbe sınırı | TI **CD74HC221M96**, SOIC-16; LCSC C133954 | Tek çiftli monostable ile iki kanala bağımsız, yazılımdan bağımsız darbe süresi sınırı. RESET/power-good ile başlangıçta kapalı tutulacak. RC değeri datasheet tolerans hesabından sonra belirlenecek. |
+| Çıkış röleleri | 2× Omron **G5V-1-DC3**, LCSC C397232 | Ayrı, kuru kontaklı SPDT röle; her kanalı ayrı sürülecek. 3 V bobin 3,3 V lojik beslemeden sürülür; MCU pini bobine doğrudan bağlanmaz. |
+| Röle sürücüsü | 2× AO3400A N-MOSFET + bobin başına flyback diyodu | GPIO'dan bobin akımını ayırır; timer çıkışı etkin değilken röle bırakır. Gate pull-down donanımsal OFF sağlar. |
+| Kart beslemesi | TI **TPS54302DDCR**, 3,3 V buck; regüleli 12 V nominal giriş | Tek 3,3 V rayı MCU, W5500, timer ve 3 V röle bobinlerini besler. Giriş için ters polarite, sigorta/akım sınırı ve TVS koruması şemaya eklenecek. Kart 24 V veya bariyer iç beslemesi için tasarlanmıyor. |
+| Programlama | ESP32-C3 dahili USB Serial/JTAG; Amphenol **124019772112A** USB-C servis portu | USB yalnız programlama/kurtarma içindir; saha haberleşmesi Ethernet'tir. USB D+/D− ESD koruması eklenecek. KiCad 10 footprint'i mevcut yerleşimde DRC'yi sıfırladı; üretici land pattern ve tedarik/PCBA fiyatı sipariş öncesi doğrulanacak. |
+| Saha bağlantısı | 3,5 mm veya 5,08 mm adımlı klemens; POWER, OPEN, CLOSE ayrı | OPEN/CLOSE röle kontakları kart beslemesinden galvanik olarak ayrı ve gerilimsiz kalır. Terminal adımı gerçek klemens ve kasa ile mekanik kontrol edilecek. |
+
+## Bu seçimin sınırları
+
+- 12 V harici regüleli adaptör ürün varsayımıdır; karttan bariyere besleme verilmeyecek. Farklı güç girişi ürün kapsamı değildir.
+- DS-TMG420 için elimizdeki ürün föyü OPEN/CLOSE komut gruplarını gösteriyor, fakat giriş akımı/gerilimi ve kabul edilen darbe süresini belirtmiyor. Bu yüzden çıkışta yalnız kuru kontak kullanılacak; ilk prototipte bariyer girişinin elektriksel sınırları ve 500 ms hedef darbe doğrulanacak.
+- G5V-1 veri sayfasındaki minimum anahtarlanan yük 1 mA / 5 VDC'dir. Bariyer girişi bundan daha düşük akımlı çıkarsa kontak seçimi yeniden doğrulanmalı; bağlantı öncesi ölçüm/test yapılmalı.
+- İlk prototip hedef darbe süresi 500 ms; bu bir ürün garantisi değildir. Timer RC değerleri, toleranslarla birlikte hesaplanıp ölçülmeden ve bariyerde denenmeden kesinleşmiş sayılmaz.
+- Mevcut KiCad yerleşimindeki ESP32-C3 modül footprint'i artık geçerli değil. Şemaya göre footprint'ler üretici land pattern'iyle yenilenecek; mevcut mekanik taslak Gerber kaynağı değildir.
+- Robotistan/LCSC stok ve fiyatları değişkendir. Bu karar tek tedarikçiye kilitlenmez; sipariş öncesi gerçek BOM, stok, PCBA yöntemi ve landed cost kontrolü gerekir. JLCPCB THT/mixed assembly kabulü parça bazında ayrıca kontrol edilecek.
+
+## Üretici kaynakları
+
+- [ESP32-C3FH4X datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.html), [şematik kontrol listesi](https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c3/schematic-checklist.html)
+- [W5500 datasheet](https://docs.wiznet.io/Product/Chip/Ethernet/W5500/datasheet), [referans şema](https://docs.wiznet.io/Product/Chip/Ethernet/W5500/ref-schematic)
+- [HR911105A üretici ürün sayfası](https://en.hanrun.com/rj45_100/154.html)
+- [CD74HC221 TI ürün sayfası](https://www.ti.com/product/CD74HC221), [datasheet](https://www.ti.com/lit/ds/symlink/cd74hc221.pdf)
+- [G5V-1 Omron datasheet](https://omronfs.omron.com/en_US/ecb/products/pdf/en-g5v_1.pdf)
+- [AO3400A manufacturer datasheet](https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf)
+- [TPS54302 TI ürün sayfası ve datasheet](https://www.ti.com/product/TPS54302)
+- [Amphenol 124019772112A üretici sayfası ve çizimi](https://www.amphenol-cs.com/product/124019772112a.html)
+- [JLCPCB PCBA: THT ve karma montaj](https://jlcpcb.com/capabilities/pcb-assembly-capabilities)
+- [LCSC ESP32-C3FH4X C39731285](https://www.lcsc.com/product-detail/C39731285.html), [W5500 C32843](https://jlcpcb.com/partdetail/WIZNET-W5500/C32843), [HR911105A C12074](https://jlcpcb.com/partdetail/12651-HR911105A/C12074), [G5V-1-DC3 C397232](https://www.lcsc.com/product-detail/C397232.html), [CD74HC221M96 C133954](https://www.lcsc.com/product-detail/C133954.html)
+
+## Sıradaki uygulama
+
+Bu MPN'lerle tek entegre KiCad şeması kur; datasheet pinleri ve MPN-footprint eşleşmelerini doğrula; giriş koruması ve timer toleransını hesapla. Sonra mevcut modül tabanlı mekanik taslağı bırakıp şemadan PCB güncelle, gerçek ağlarla ERC/DRC çalıştır. Üretim paketi ancak elektriksel doğrulama ve bariyer ilk-ürün testi sonrasında çıkarılacak.

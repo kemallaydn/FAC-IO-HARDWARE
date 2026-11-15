@@ -1,0 +1,826 @@
+** Drc report for DRAFT-FAC-IO-Ethernet-2relay-connected.kicad_pcb **
+** Created on 2026-11-14T19:36:24 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 0 DRC violations **
+
+** Found 202 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(26.2125 mm, 57.0000 mm): 1 için [+3V3] L2 ayak F.Cu
+    @(30.1750 mm, 55.0000 mm): 1 için [+3V3] R12 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(26.2125 mm, 57.0000 mm): 1 için [+3V3] L2 ayak F.Cu
+    @(30.1750 mm, 65.0000 mm): 1 için [+3V3] R15 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.1750 mm, 50.0000 mm): 1 için [+3V3] R11 ayak F.Cu
+    @(30.1750 mm, 55.0000 mm): 1 için [+3V3] R12 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(35.5625 mm, 31.2500 mm): 3 için [+3V3] U1 ayak F.Cu
+    @(35.5625 mm, 30.7500 mm): 2 için [+3V3] U1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(35.5625 mm, 31.2500 mm): 3 için [+3V3] U1 ayak F.Cu
+    @(37.2500 mm, 34.4375 mm): 11 için [+3V3] U1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(36.2500 mm, 29.5625 mm): 32 için [+3V3] U1 ayak F.Cu
+    @(36.7500 mm, 29.5625 mm): 31 için [+3V3] U1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(36.2500 mm, 29.5625 mm): 32 için [+3V3] U1 ayak F.Cu
+    @(35.5625 mm, 30.7500 mm): 2 için [+3V3] U1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.4375 mm, 33.2500 mm): 18 için [+3V3] U1 ayak F.Cu
+    @(40.4375 mm, 33.7500 mm): 17 için [+3V3] U1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.4375 mm, 33.2500 mm): 18 için [+3V3] U1 ayak F.Cu
+    @(46.1750 mm, 32.0000 mm): 1 için [+3V3] R3 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.4375 mm, 33.7500 mm): 17 için [+3V3] U1 ayak F.Cu
+    @(37.2500 mm, 34.4375 mm): 11 için [+3V3] U1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.4750 mm, 49.5550 mm): 16 için [+3V3] U3 ayak F.Cu
+    @(44.1750 mm, 38.0000 mm): 1 için [+3V3] R4 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.4750 mm, 49.5550 mm): 16 için [+3V3] U3 ayak F.Cu
+    @(30.1750 mm, 50.0000 mm): 1 için [+3V3] R11 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(43.1750 mm, 65.0000 mm): 1 için [+3V3] R16 ayak F.Cu
+    @(30.1750 mm, 65.0000 mm): 1 için [+3V3] R15 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(44.1750 mm, 38.0000 mm): 1 için [+3V3] R4 ayak F.Cu
+    @(40.4375 mm, 33.7500 mm): 17 için [+3V3] U1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.1750 mm, 32.0000 mm): 1 için [+3V3] R3 ayak F.Cu
+    @(55.7500 mm, 27.8375 mm): 45 için [+3V3] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(51.9375 mm, 52.0000 mm): 3 için [+3V3] U5 ayak F.Cu
+    @(53.2250 mm, 49.0000 mm): 1 için [+3V3] C24 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(51.9375 mm, 52.0000 mm): 3 için [+3V3] U5 ayak F.Cu
+    @(42.4750 mm, 49.5550 mm): 16 için [+3V3] U3 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.2500 mm, 27.8375 mm): 44 için [+3V3] U2 ayak F.Cu
+    @(55.7500 mm, 27.8375 mm): 45 için [+3V3] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.7500 mm, 27.8375 mm): 43 için [+3V3] U2 ayak F.Cu
+    @(56.2500 mm, 27.8375 mm): 44 için [+3V3] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.7500 mm, 27.8375 mm): 43 için [+3V3] U2 ayak F.Cu
+    @(61.1625 mm, 33.2500 mm): 28 için [+3V3] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(59.2125 mm, 18.0000 mm): 1 için [+3V3] L3 ayak F.Cu
+    @(56.7500 mm, 27.8375 mm): 43 için [+3V3] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(63.2250 mm, 41.0000 mm): 1 için [+3V3] C12 ayak F.Cu
+    @(61.1625 mm, 33.2500 mm): 28 için [+3V3] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(68.2250 mm, 41.0000 mm): 1 için [+3V3] C13 ayak F.Cu
+    @(63.2250 mm, 41.0000 mm): 1 için [+3V3] C12 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(69.3500 mm, 53.0000 mm): 1 için [+3V3] D4 ayak F.Cu
+    @(78.0000 mm, 55.5400 mm): 2'in Delik İçi Kaplamalı Geçit pedi [+3V3] K1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(69.3500 mm, 53.0000 mm): 1 için [+3V3] D4 ayak F.Cu
+    @(68.2250 mm, 41.0000 mm): 1 için [+3V3] C13 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(69.3500 mm, 70.0000 mm): 1 için [+3V3] D5 ayak F.Cu
+    @(78.0000 mm, 72.5400 mm): 2'in Delik İçi Kaplamalı Geçit pedi [+3V3] K2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(69.3500 mm, 70.0000 mm): 1 için [+3V3] D5 ayak F.Cu
+    @(78.0000 mm, 55.5400 mm): 2'in Delik İçi Kaplamalı Geçit pedi [+3V3] K1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.1750 mm, 43.0000 mm): 1 için [+3V3] R1 ayak F.Cu
+    @(89.6550 mm, 36.0000 mm): 2 için [+3V3] L1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(81.1750 mm, 43.0000 mm): 1 için [+3V3] R1 ayak F.Cu
+    @(78.0000 mm, 55.5400 mm): 2'in Delik İçi Kaplamalı Geçit pedi [+3V3] K1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(96.2250 mm, 35.0000 mm): 1 için [+3V3] C5 ayak F.Cu
+    @(96.2250 mm, 30.0000 mm): 1 için [+3V3] C4 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(96.2250 mm, 35.0000 mm): 1 için [+3V3] C5 ayak F.Cu
+    @(89.6550 mm, 36.0000 mm): 2 için [+3V3] L1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(96.2250 mm, 40.0000 mm): 1 için [+3V3] C6 ayak F.Cu
+    @(96.2250 mm, 35.0000 mm): 1 için [+3V3] C5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.6500 mm, 53.0000 mm): 2 için [OPEN_COIL_LOW] D4 ayak F.Cu
+    @(57.1375 mm, 56.0000 mm): 3 için [OPEN_COIL_LOW] Q1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(83.0800 mm, 55.5400 mm): 9'in Delik İçi Kaplamalı Geçit pedi [OPEN_COIL_LOW] K1
+    @(72.6500 mm, 53.0000 mm): 2 için [OPEN_COIL_LOW] D4 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(11.0000 mm, 45.0000 mm): 1'in Delik İçi Kaplamalı Geçit pedi [ETH_TDP] J1
+    @(52.8375 mm, 29.7500 mm): 2 için [ETH_TDP] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(8.4600 mm, 43.7400 mm): 2'in Delik İçi Kaplamalı Geçit pedi [ETH_TDN] J1
+    @(52.8375 mm, 29.2500 mm): 1 için [ETH_TDN] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(11.0000 mm, 42.4600 mm): 3'in Delik İçi Kaplamalı Geçit pedi [ETH_RDP_LINE] J1
+    @(34.7750 mm, 43.0000 mm): 2 için [ETH_RDP_LINE] C17 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.7750 mm, 43.0000 mm): 2 için [ETH_RDP_LINE] C17 ayak F.Cu
+    @(39.1750 mm, 43.0000 mm): 1 için [ETH_RDP_LINE] R14 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(11.0000 mm, 39.9200 mm): 5'in Delik İçi Kaplamalı Geçit pedi [+3V3CT] J1
+    @(8.4600 mm, 41.2000 mm): 4'in Delik İçi Kaplamalı Geçit pedi [+3V3CT] J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.7875 mm, 57.0000 mm): 2 için [+3V3CT] L2 ayak F.Cu
+    @(11.0000 mm, 39.9200 mm): 5'in Delik İçi Kaplamalı Geçit pedi [+3V3CT] J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.7750 mm, 38.0000 mm): 2 için [ETH_RDN_LINE] C16 ayak F.Cu
+    @(8.4600 mm, 38.6600 mm): 6'in Delik İçi Kaplamalı Geçit pedi [ETH_RDN_LINE] J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.1750 mm, 38.0000 mm): 1 için [ETH_RDN_LINE] R13 ayak F.Cu
+    @(34.7750 mm, 38.0000 mm): 2 için [ETH_RDN_LINE] C16 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(8.4600 mm, 36.1200 mm): 8'in Delik İçi Kaplamalı Geçit pedi [CHASSIS_GND] J1
+    @(14.3100 mm, 48.3050 mm): SH'in Delik İçi Kaplamalı Geçit pedi [CHASSIS_GND] J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.3100 mm, 32.8150 mm): SH'in Delik İçi Kaplamalı Geçit pedi [CHASSIS_GND] J1
+    @(8.4600 mm, 36.1200 mm): 8'in Delik İçi Kaplamalı Geçit pedi [CHASSIS_GND] J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.3100 mm, 48.3050 mm): SH'in Delik İçi Kaplamalı Geçit pedi [CHASSIS_GND] J1
+    @(21.2250 mm, 62.0000 mm): 1 için [CHASSIS_GND] C21 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.5500 mm, 79.9750 mm): SH'in Delik İçi Kaplamalı Geçit pedi [CHASSIS_GND] J5
+    @(37.5500 mm, 83.1750 mm): SH'in Delik İçi Kaplamalı Geçit pedi [CHASSIS_GND] J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.5500 mm, 79.9750 mm): SH'in Delik İçi Kaplamalı Geçit pedi [CHASSIS_GND] J5
+    @(21.2250 mm, 62.0000 mm): 1 için [CHASSIS_GND] C21 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.4500 mm, 79.9750 mm): SH'in Delik İçi Kaplamalı Geçit pedi [CHASSIS_GND] J5
+    @(37.5500 mm, 79.9750 mm): SH'in Delik İçi Kaplamalı Geçit pedi [CHASSIS_GND] J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.4500 mm, 83.1750 mm): SH'in Delik İçi Kaplamalı Geçit pedi [CHASSIS_GND] J5
+    @(46.4500 mm, 79.9750 mm): SH'in Delik İçi Kaplamalı Geçit pedi [CHASSIS_GND] J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(22.2600 mm, 47.1850 mm): 9'in Delik İçi Kaplamalı Geçit pedi [RJ45_LED_GREEN_A] J1
+    @(31.8250 mm, 50.0000 mm): 2 için [RJ45_LED_GREEN_A] R11 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(22.2600 mm, 44.6450 mm): 10'in Delik İçi Kaplamalı Geçit pedi [W5500_ACTLED] J1
+    @(61.1625 mm, 33.7500 mm): 27 için [W5500_ACTLED] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(22.2600 mm, 36.4750 mm): 11'in Delik İçi Kaplamalı Geçit pedi [W5500_LINKLED] J1
+    @(61.1625 mm, 34.7500 mm): 25 için [W5500_LINKLED] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(22.2600 mm, 33.9350 mm): 12'in Delik İçi Kaplamalı Geçit pedi [RJ45_LED_YELLOW_A] J1
+    @(31.8250 mm, 55.0000 mm): 2 için [RJ45_LED_YELLOW_A] R12 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(65.1375 mm, 56.0000 mm): 3 için [CLOSE_COIL_LOW] Q2 ayak F.Cu
+    @(72.6500 mm, 70.0000 mm): 2 için [CLOSE_COIL_LOW] D5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.6500 mm, 70.0000 mm): 2 için [CLOSE_COIL_LOW] D5 ayak F.Cu
+    @(83.0800 mm, 72.5400 mm): 9'in Delik İçi Kaplamalı Geçit pedi [CLOSE_COIL_LOW] K2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(53.8250 mm, 62.0000 mm): 2 için [OPEN_GATE] R17 ayak F.Cu
+    @(55.1750 mm, 67.0000 mm): 1 için [OPEN_GATE] R18 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(54.8625 mm, 55.0500 mm): 1 için [OPEN_GATE] Q1 ayak F.Cu
+    @(53.8250 mm, 62.0000 mm): 2 için [OPEN_GATE] R17 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(22.7750 mm, 62.0000 mm): 2 için [GND] C21 ayak F.Cu
+    @(30.8250 mm, 61.0000 mm): 2 için [GND] R21 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(22.7750 mm, 62.0000 mm): 2 için [GND] C21 ayak F.Cu
+    @(17.0800 mm, 78.0000 mm): 2'in Delik İçi Kaplamalı Geçit pedi [GND] J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(30.7750 mm, 23.0000 mm): 2 için [GND] C7 ayak F.Cu
+    @(30.7750 mm, 27.0000 mm): 2 için [GND] C8 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.0000 mm, 17.5000 mm): 2'in Delik İçi Kaplamalı Geçit pedi [GND] SW1
+    @(30.7750 mm, 23.0000 mm): 2 için [GND] C7 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.0000 mm, 17.5000 mm): 2'in Delik İçi Kaplamalı Geçit pedi [GND] SW1
+    @(40.5000 mm, 17.5000 mm): 2'in Delik İçi Kaplamalı Geçit pedi [GND] SW1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.5250 mm, 49.5550 mm): 1 için [GND] U3 ayak F.Cu
+    @(40.8250 mm, 43.0000 mm): 2 için [GND] R14 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.5250 mm, 58.4450 mm): 8 için [GND] U3 ayak F.Cu
+    @(42.4750 mm, 58.4450 mm): 9 için [GND] U3 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.5250 mm, 58.4450 mm): 8 için [GND] U3 ayak F.Cu
+    @(30.8250 mm, 61.0000 mm): 2 için [GND] R21 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(38.9500 mm, 79.8000 mm): A1 için [GND] J5 ayak F.Cu
+    @(38.4500 mm, 79.8000 mm): A1 için [GND] J5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(38.9500 mm, 79.8000 mm): A1 için [GND] J5 ayak F.Cu
+    @(39.0000 mm, 81.0500 mm): B12 için [GND] J5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.5000 mm, 17.5000 mm): 2'in Delik İçi Kaplamalı Geçit pedi [GND] SW1
+    @(49.0000 mm, 17.5000 mm): 2'in Delik İçi Kaplamalı Geçit pedi [GND] SW2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.8250 mm, 38.0000 mm): 2 için [GND] R13 ayak F.Cu
+    @(38.0000 mm, 32.0000 mm): 33 için [GND] U1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.8250 mm, 43.0000 mm): 2 için [GND] R14 ayak F.Cu
+    @(40.8250 mm, 38.0000 mm): 2 için [GND] R13 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.7750 mm, 27.0000 mm): 2 için [GND] C9 ayak F.Cu
+    @(38.0000 mm, 32.0000 mm): 33 için [GND] U1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.7750 mm, 27.0000 mm): 2 için [GND] C9 ayak F.Cu
+    @(49.7750 mm, 29.0000 mm): 2 için [GND] C23 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(45.0000 mm, 81.0500 mm): B1 için [GND] J5 ayak F.Cu
+    @(39.0000 mm, 81.0500 mm): B12 için [GND] J5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(45.0500 mm, 79.8000 mm): A12 için [GND] J5 ayak F.Cu
+    @(45.0000 mm, 81.0500 mm): B1 için [GND] J5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(45.5500 mm, 79.8000 mm): A1 için [GND] J5 ayak F.Cu
+    @(45.0500 mm, 79.8000 mm): A12 için [GND] J5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(48.8250 mm, 61.0000 mm): 2 için [GND] R22 ayak F.Cu
+    @(42.4750 mm, 58.4450 mm): 9 için [GND] U3 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(48.8250 mm, 61.0000 mm): 2 için [GND] R22 ayak F.Cu
+    @(54.8625 mm, 56.9500 mm): 2 için [GND] Q1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(49.0000 mm, 17.5000 mm): 2'in Delik İçi Kaplamalı Geçit pedi [GND] SW2
+    @(52.7750 mm, 22.0000 mm): 2 için [GND] C10 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(49.7750 mm, 24.0000 mm): 2 için [GND] C22 ayak F.Cu
+    @(52.7750 mm, 22.0000 mm): 2 için [GND] C10 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(49.7750 mm, 24.0000 mm): 2 için [GND] C22 ayak F.Cu
+    @(49.7750 mm, 29.0000 mm): 2 için [GND] C23 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(49.7750 mm, 29.0000 mm): 2 için [GND] C23 ayak F.Cu
+    @(52.8375 mm, 30.2500 mm): 3 için [GND] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(50.0625 mm, 51.0500 mm): 1 için [GND] U5 ayak F.Cu
+    @(47.7750 mm, 49.0000 mm): 2 için [GND] C20 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(50.0625 mm, 51.0500 mm): 1 için [GND] U5 ayak F.Cu
+    @(54.7750 mm, 49.0000 mm): 2 için [GND] C24 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(50.8250 mm, 76.0000 mm): 2 için [GND] R7 ayak F.Cu
+    @(45.5500 mm, 79.8000 mm): A1 için [GND] J5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(52.7750 mm, 22.0000 mm): 2 için [GND] C10 ayak F.Cu
+    @(56.7750 mm, 22.0000 mm): 2 için [GND] C11 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(52.8375 mm, 33.2500 mm): 9 için [GND] U2 ayak F.Cu
+    @(52.8375 mm, 30.2500 mm): 3 için [GND] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(52.8375 mm, 33.2500 mm): 9 için [GND] U2 ayak F.Cu
+    @(54.7500 mm, 36.1625 mm): 14 için [GND] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(54.2500 mm, 27.8375 mm): 48 için [GND] U2 ayak F.Cu
+    @(52.8375 mm, 30.2500 mm): 3 için [GND] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(54.7500 mm, 36.1625 mm): 14 için [GND] U2 ayak F.Cu
+    @(54.8250 mm, 43.0000 mm): 2 için [GND] R9 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(54.7750 mm, 49.0000 mm): 2 için [GND] C24 ayak F.Cu
+    @(54.8250 mm, 43.0000 mm): 2 için [GND] R9 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(54.8625 mm, 56.9500 mm): 2 için [GND] Q1 ayak F.Cu
+    @(50.0625 mm, 51.0500 mm): 1 için [GND] U5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.7500 mm, 36.1625 mm): 16 için [GND] U2 ayak F.Cu
+    @(54.7500 mm, 36.1625 mm): 14 için [GND] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.8250 mm, 76.0000 mm): 2 için [GND] R8 ayak F.Cu
+    @(50.8250 mm, 76.0000 mm): 2 için [GND] R7 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.8250 mm, 76.0000 mm): 2 için [GND] R8 ayak F.Cu
+    @(56.8250 mm, 67.0000 mm): 2 için [GND] R18 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.0000 mm, 85.5400 mm): 2'in Delik İçi Kaplamalı Geçit pedi [GND] J6
+    @(62.0000 mm, 85.5400 mm): 2'in Delik İçi Kaplamalı Geçit pedi [GND] J7
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.0000 mm, 85.5400 mm): 2'in Delik İçi Kaplamalı Geçit pedi [GND] J6
+    @(55.8250 mm, 76.0000 mm): 2 için [GND] R8 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.7750 mm, 22.0000 mm): 2 için [GND] C11 ayak F.Cu
+    @(55.5000 mm, 17.5000 mm): 2'in Delik İçi Kaplamalı Geçit pedi [GND] SW2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.8250 mm, 67.0000 mm): 2 için [GND] R18 ayak F.Cu
+    @(48.8250 mm, 61.0000 mm): 2 için [GND] R22 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(57.2500 mm, 36.1625 mm): 19 için [GND] U2 ayak F.Cu
+    @(55.7500 mm, 36.1625 mm): 16 için [GND] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(59.2500 mm, 36.1625 mm): 23 için [GND] U2 ayak F.Cu
+    @(57.2500 mm, 36.1625 mm): 19 için [GND] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(61.1625 mm, 32.7500 mm): 29 için [GND] U2 ayak F.Cu
+    @(59.2500 mm, 36.1625 mm): 23 için [GND] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(62.8625 mm, 56.9500 mm): 2 için [GND] Q2 ayak F.Cu
+    @(54.8625 mm, 56.9500 mm): 2 için [GND] Q1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(64.7750 mm, 41.0000 mm): 2 için [GND] C12 ayak F.Cu
+    @(69.7750 mm, 41.0000 mm): 2 için [GND] C13 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(64.7750 mm, 41.0000 mm): 2 için [GND] C12 ayak F.Cu
+    @(59.2500 mm, 36.1625 mm): 23 için [GND] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(65.8250 mm, 67.0000 mm): 2 için [GND] R20 ayak F.Cu
+    @(56.8250 mm, 67.0000 mm): 2 için [GND] R18 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.0000 mm, 36.0000 mm): 2 için [GND] D3 ayak F.Cu
+    @(69.7750 mm, 41.0000 mm): 2 için [GND] C13 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.0000 mm, 36.0000 mm): 2 için [GND] D3 ayak F.Cu
+    @(72.7750 mm, 28.0000 mm): 2 için [GND] C15 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.7750 mm, 23.0000 mm): 2 için [GND] C14 ayak F.Cu
+    @(72.7750 mm, 28.0000 mm): 2 için [GND] C15 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(72.7750 mm, 23.0000 mm): 2 için [GND] C14 ayak F.Cu
+    @(80.7750 mm, 24.0000 mm): 2 için [GND] C1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.8625 mm, 35.0500 mm): 1 için [GND] U4 ayak F.Cu
+    @(72.0000 mm, 36.0000 mm): 2 için [GND] D3 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.8625 mm, 35.0500 mm): 1 için [GND] U4 ayak F.Cu
+    @(84.8250 mm, 47.0000 mm): 2 için [GND] R2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(80.7750 mm, 24.0000 mm): 2 için [GND] C1 ayak F.Cu
+    @(85.7750 mm, 24.0000 mm): 2 için [GND] C2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(85.7750 mm, 24.0000 mm): 2 için [GND] C2 ayak F.Cu
+    @(97.7750 mm, 30.0000 mm): 2 için [GND] C4 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(88.1500 mm, 17.0000 mm): 2 için [GND] D2 ayak F.Cu
+    @(85.7750 mm, 24.0000 mm): 2 için [GND] C2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.7750 mm, 35.0000 mm): 2 için [GND] C5 ayak F.Cu
+    @(97.7750 mm, 30.0000 mm): 2 için [GND] C4 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97.7750 mm, 40.0000 mm): 2 için [GND] C6 ayak F.Cu
+    @(97.7750 mm, 35.0000 mm): 2 için [GND] C5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(82.8250 mm, 43.0000 mm): 2 için [BUCK_FB] R1 ayak F.Cu
+    @(80.1375 mm, 36.9500 mm): 4 için [BUCK_FB] U4 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(83.1750 mm, 47.0000 mm): 1 için [BUCK_FB] R2 ayak F.Cu
+    @(82.8250 mm, 43.0000 mm): 2 için [BUCK_FB] R1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.5250 mm, 52.0950 mm): 3 için [RESET_N] U3 ayak F.Cu
+    @(42.4750 mm, 55.9050 mm): 11 için [RESET_N] U3 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.5000 mm, 13.0000 mm): 1'in Delik İçi Kaplamalı Geçit pedi [RESET_N] SW1
+    @(34.0000 mm, 13.0000 mm): 1'in Delik İçi Kaplamalı Geçit pedi [RESET_N] SW1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(41.2250 mm, 27.0000 mm): 1 için [RESET_N] C9 ayak F.Cu
+    @(47.8250 mm, 32.0000 mm): 2 için [RESET_N] R3 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(41.2250 mm, 27.0000 mm): 1 için [RESET_N] C9 ayak F.Cu
+    @(35.5625 mm, 33.2500 mm): 7 için [RESET_N] U1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(41.2250 mm, 27.0000 mm): 1 için [RESET_N] C9 ayak F.Cu
+    @(40.5000 mm, 13.0000 mm): 1'in Delik İçi Kaplamalı Geçit pedi [RESET_N] SW1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.4750 mm, 55.9050 mm): 11 için [RESET_N] U3 ayak F.Cu
+    @(46.2250 mm, 49.0000 mm): 1 için [RESET_N] C20 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.2250 mm, 49.0000 mm): 1 için [RESET_N] C20 ayak F.Cu
+    @(50.0625 mm, 52.9500 mm): 2 için [RESET_N] U5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(46.2250 mm, 49.0000 mm): 1 için [RESET_N] C20 ayak F.Cu
+    @(47.8250 mm, 32.0000 mm): 2 için [RESET_N] R3 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(68.0000 mm, 36.0000 mm): 1 için [BUCK_SW] D3 ayak F.Cu
+    @(77.8625 mm, 36.0000 mm): 2 için [BUCK_SW] U4 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(80.7750 mm, 31.0000 mm): 2 için [BUCK_SW] C3 ayak F.Cu
+    @(77.8625 mm, 36.0000 mm): 2 için [BUCK_SW] U4 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(86.3450 mm, 36.0000 mm): 1 için [BUCK_SW] L1 ayak F.Cu
+    @(80.7750 mm, 31.0000 mm): 2 için [BUCK_SW] C3 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(35.5625 mm, 32.7500 mm): 6 için [W5500_RST_N] U1 ayak F.Cu
+    @(59.7500 mm, 27.8375 mm): 37 için [W5500_RST_N] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(35.5625 mm, 33.7500 mm): 8 için [W5500_INT_N] U1 ayak F.Cu
+    @(61.1625 mm, 29.2500 mm): 36 için [W5500_INT_N] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(36.2500 mm, 34.4375 mm): 9 için [ETH_MOSI] U1 ayak F.Cu
+    @(61.1625 mm, 29.7500 mm): 35 için [ETH_MOSI] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(36.7500 mm, 34.4375 mm): 10 için [ETH_MISO] U1 ayak F.Cu
+    @(61.1625 mm, 30.2500 mm): 34 için [ETH_MISO] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.7500 mm, 34.4375 mm): 12 için [ETH_SCLK] U1 ayak F.Cu
+    @(61.1625 mm, 30.7500 mm): 33 için [ETH_SCLK] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(38.2500 mm, 34.4375 mm): 13 için [ETH_CS_N] U1 ayak F.Cu
+    @(61.1625 mm, 31.2500 mm): 32 için [ETH_CS_N] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(29.1750 mm, 61.0000 mm): 1 için [OPEN_REQ] R21 ayak F.Cu
+    @(37.5250 mm, 50.8250 mm): 2 için [OPEN_REQ] U3 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.5250 mm, 50.8250 mm): 2 için [OPEN_REQ] U3 ayak F.Cu
+    @(38.7500 mm, 34.4375 mm): 14 için [OPEN_REQ] U1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.2500 mm, 34.4375 mm): 15 için [BOOT_N] U1 ayak F.Cu
+    @(45.8250 mm, 38.0000 mm): 2 için [BOOT_N] R4 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(49.0000 mm, 13.0000 mm): 1'in Delik İçi Kaplamalı Geçit pedi [BOOT_N] SW2
+    @(39.2500 mm, 34.4375 mm): 15 için [BOOT_N] U1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.5000 mm, 13.0000 mm): 1'in Delik İçi Kaplamalı Geçit pedi [BOOT_N] SW2
+    @(49.0000 mm, 13.0000 mm): 1'in Delik İçi Kaplamalı Geçit pedi [BOOT_N] SW2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.7500 mm, 34.4375 mm): 16 için [CLOSE_REQ] U1 ayak F.Cu
+    @(42.4750 mm, 57.1750 mm): 10 için [CLOSE_REQ] U3 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.4750 mm, 57.1750 mm): 10 için [CLOSE_REQ] U3 ayak F.Cu
+    @(47.1750 mm, 61.0000 mm): 1 için [CLOSE_REQ] R22 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.7500 mm, 29.5625 mm): 25 için [USB_D-_SOC] U1 ayak F.Cu
+    @(48.8250 mm, 45.0000 mm): 2 için [USB_D-_SOC] R6 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(39.2500 mm, 29.5625 mm): 26 için [USB_D+_SOC] U1 ayak F.Cu
+    @(48.8250 mm, 40.0000 mm): 2 için [USB_D+_SOC] R5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(38.7500 mm, 29.5625 mm): 27 için [UART_RX_TEST] U1 ayak F.Cu
+    @(62.0000 mm, 83.0000 mm): 1'in Delik İçi Kaplamalı Geçit pedi [UART_RX_TEST] J7
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(38.2500 mm, 29.5625 mm): 28 için [UART_TX_TEST] U1 ayak F.Cu
+    @(56.0000 mm, 83.0000 mm): 1'in Delik İçi Kaplamalı Geçit pedi [UART_TX_TEST] J6
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(35.1000 mm, 22.8500 mm): 2 için [ESP_XTAL_N] Y1 ayak F.Cu
+    @(29.2250 mm, 27.0000 mm): 1 için [ESP_XTAL_N] C8 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.7500 mm, 29.5625 mm): 29 için [ESP_XTAL_N] U1 ayak F.Cu
+    @(35.1000 mm, 22.8500 mm): 2 için [ESP_XTAL_N] Y1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(32.9000 mm, 22.8500 mm): 1 için [ESP_XTAL_P] Y1 ayak F.Cu
+    @(29.2250 mm, 23.0000 mm): 1 için [ESP_XTAL_P] C7 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.2500 mm, 29.5625 mm): 30 için [ESP_XTAL_P] U1 ayak F.Cu
+    @(32.9000 mm, 22.8500 mm): 1 için [ESP_XTAL_P] Y1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.5250 mm, 57.1750 mm): 7 için [CLOSE_RX_CX] U3 ayak F.Cu
+    @(44.8250 mm, 65.0000 mm): 2 için [CLOSE_RX_CX] R16 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(44.8250 mm, 65.0000 mm): 2 için [CLOSE_RX_CX] R16 ayak F.Cu
+    @(47.2250 mm, 65.0000 mm): 1 için [CLOSE_RX_CX] C19 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.5250 mm, 55.9050 mm): 6 için [CLOSE_CX] U3 ayak F.Cu
+    @(48.7750 mm, 65.0000 mm): 2 için [CLOSE_CX] C19 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(77.8625 mm, 36.9500 mm): 3 için [+12V_PROT] U4 ayak F.Cu
+    @(80.1375 mm, 36.0000 mm): 5 için [+12V_PROT] U4 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(80.1375 mm, 36.0000 mm): 5 için [+12V_PROT] U4 ayak F.Cu
+    @(79.2250 mm, 24.0000 mm): 1 için [+12V_PROT] C1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(83.8500 mm, 17.0000 mm): 1 için [+12V_PROT] D2 ayak F.Cu
+    @(75.0000 mm, 12.0000 mm): 1 için [+12V_PROT] D1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(84.2250 mm, 24.0000 mm): 1 için [+12V_PROT] C2 ayak F.Cu
+    @(79.2250 mm, 24.0000 mm): 1 için [+12V_PROT] C1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(84.2250 mm, 24.0000 mm): 1 için [+12V_PROT] C2 ayak F.Cu
+    @(83.8500 mm, 17.0000 mm): 1 için [+12V_PROT] D2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.4750 mm, 53.3650 mm): 13 için [OPEN_PULSE] U3 ayak F.Cu
+    @(52.1750 mm, 62.0000 mm): 1 için [OPEN_PULSE] R17 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(12.0000 mm, 78.0000 mm): 1'in Delik İçi Kaplamalı Geçit pedi [+12V_RAW] J2
+    @(66.6000 mm, 12.0000 mm): 1 için [+12V_RAW] F1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.2250 mm, 22.0000 mm): 1 için [W5500_1V2O] C11 ayak F.Cu
+    @(58.7500 mm, 36.1625 mm): 22 için [W5500_1V2O] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(79.2250 mm, 31.0000 mm): 1 için [BUCK_BOOT] C3 ayak F.Cu
+    @(80.1375 mm, 35.0500 mm): 6 için [BUCK_BOOT] U4 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(48.2250 mm, 24.0000 mm): 1 için [+3V3A] C22 ayak F.Cu
+    @(48.2250 mm, 29.0000 mm): 1 için [+3V3A] C23 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(48.2250 mm, 29.0000 mm): 1 için [+3V3A] C23 ayak F.Cu
+    @(52.8375 mm, 30.7500 mm): 4 için [+3V3A] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(52.8375 mm, 30.7500 mm): 4 için [+3V3A] U2 ayak F.Cu
+    @(52.8375 mm, 32.7500 mm): 8 için [+3V3A] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(52.8375 mm, 34.2500 mm): 11 için [+3V3A] U2 ayak F.Cu
+    @(52.8375 mm, 32.7500 mm): 8 için [+3V3A] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(52.8375 mm, 34.2500 mm): 11 için [+3V3A] U2 ayak F.Cu
+    @(55.2500 mm, 36.1625 mm): 15 için [+3V3A] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(55.2500 mm, 36.1625 mm): 15 için [+3V3A] U2 ayak F.Cu
+    @(56.2500 mm, 36.1625 mm): 17 için [+3V3A] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(56.2500 mm, 36.1625 mm): 17 için [+3V3A] U2 ayak F.Cu
+    @(58.2500 mm, 36.1625 mm): 21 için [+3V3A] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(60.7875 mm, 18.0000 mm): 2 için [+3V3A] L3 ayak F.Cu
+    @(48.2250 mm, 24.0000 mm): 1 için [+3V3A] C22 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(69.4000 mm, 12.0000 mm): 2 için [+12V_FUSED] F1 ayak F.Cu
+    @(79.0000 mm, 12.0000 mm): 2 için [+12V_FUSED] D1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(61.1625 mm, 31.7500 mm): 31 için [W5500_XO] U2 ayak F.Cu
+    @(65.1750 mm, 33.0000 mm): 1 için [W5500_XO] R10 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(64.9000 mm, 22.8500 mm): 1 için [W5500_XO] Y2 ayak F.Cu
+    @(61.1625 mm, 31.7500 mm): 31 için [W5500_XO] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(71.2250 mm, 23.0000 mm): 1 için [W5500_XO] C14 ayak F.Cu
+    @(64.9000 mm, 22.8500 mm): 1 için [W5500_XO] Y2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(61.1625 mm, 32.2500 mm): 30 için [W5500_XI] U2 ayak F.Cu
+    @(66.8250 mm, 33.0000 mm): 2 için [W5500_XI] R10 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(66.8250 mm, 33.0000 mm): 2 için [W5500_XI] R10 ayak F.Cu
+    @(71.2250 mm, 28.0000 mm): 1 için [W5500_XI] C15 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(71.2250 mm, 28.0000 mm): 1 için [W5500_XI] C15 ayak F.Cu
+    @(67.1000 mm, 22.8500 mm): 2 için [W5500_XI] Y2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(41.7500 mm, 79.8000 mm): A6 için [USB_D+] J5 ayak F.Cu
+    @(42.5000 mm, 81.0500 mm): B6 için [USB_D+] J5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(47.1750 mm, 40.0000 mm): 1 için [USB_D+] R5 ayak F.Cu
+    @(41.7500 mm, 79.8000 mm): A6 için [USB_D+] J5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.0000 mm, 63.1600 mm): 5'in Delik İçi Kaplamalı Geçit pedi [OPEN_COM] K1
+    @(83.0800 mm, 63.1600 mm): 6'in Delik İçi Kaplamalı Geçit pedi [OPEN_COM] K1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(83.0800 mm, 63.1600 mm): 6'in Delik İçi Kaplamalı Geçit pedi [OPEN_COM] K1
+    @(96.0000 mm, 47.0000 mm): 1'in Delik İçi Kaplamalı Geçit pedi [OPEN_COM] J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(83.0800 mm, 53.0000 mm): 10'in Delik İçi Kaplamalı Geçit pedi [OPEN_NO] K1
+    @(90.9200 mm, 47.0000 mm): 2'in Delik İçi Kaplamalı Geçit pedi [OPEN_NO] J3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(62.8250 mm, 62.0000 mm): 2 için [CLOSE_GATE] R19 ayak F.Cu
+    @(64.1750 mm, 67.0000 mm): 1 için [CLOSE_GATE] R20 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(62.8625 mm, 55.0500 mm): 1 için [CLOSE_GATE] Q2 ayak F.Cu
+    @(62.8250 mm, 62.0000 mm): 2 için [CLOSE_GATE] R19 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(41.2500 mm, 79.8000 mm): A5 için [USB_CC1] J5 ayak F.Cu
+    @(49.1750 mm, 76.0000 mm): 1 için [USB_CC1] R7 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(51.2250 mm, 22.0000 mm): 1 için [W5500_TOCAP] C10 ayak F.Cu
+    @(57.7500 mm, 36.1625 mm): 20 için [W5500_TOCAP] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.0000 mm, 80.1600 mm): 5'in Delik İçi Kaplamalı Geçit pedi [CLOSE_COM] K2
+    @(83.0800 mm, 80.1600 mm): 6'in Delik İçi Kaplamalı Geçit pedi [CLOSE_COM] K2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(83.0800 mm, 80.1600 mm): 6'in Delik İçi Kaplamalı Geçit pedi [CLOSE_COM] K2
+    @(96.0000 mm, 68.0000 mm): 1'in Delik İçi Kaplamalı Geçit pedi [CLOSE_COM] J4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(83.0800 mm, 70.0000 mm): 10'in Delik İçi Kaplamalı Geçit pedi [CLOSE_NO] K2
+    @(90.9200 mm, 68.0000 mm): 2'in Delik İçi Kaplamalı Geçit pedi [CLOSE_NO] J4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(43.0000 mm, 81.0500 mm): B5 için [USB_CC2] J5 ayak F.Cu
+    @(54.1750 mm, 76.0000 mm): 1 için [USB_CC2] R8 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.2250 mm, 43.0000 mm): 1 için [ETH_RDP_PHY] C17 ayak F.Cu
+    @(52.8375 mm, 31.7500 mm): 6 için [ETH_RDP_PHY] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(37.5250 mm, 54.6350 mm): 5 için [CLOSE_PULSE] U3 ayak F.Cu
+    @(61.1750 mm, 62.0000 mm): 1 için [CLOSE_PULSE] R19 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(52.8375 mm, 33.7500 mm): 10 için [W5500_EXRES] U2 ayak F.Cu
+    @(53.1750 mm, 43.0000 mm): 1 için [W5500_EXRES] R9 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.2250 mm, 38.0000 mm): 1 için [ETH_RDN_PHY] C16 ayak F.Cu
+    @(52.8375 mm, 31.2500 mm): 5 için [ETH_RDN_PHY] U2 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(31.8250 mm, 65.0000 mm): 2 için [OPEN_RX_CX] R15 ayak F.Cu
+    @(34.2250 mm, 65.0000 mm): 1 için [OPEN_RX_CX] C18 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(34.2250 mm, 65.0000 mm): 1 için [OPEN_RX_CX] C18 ayak F.Cu
+    @(42.4750 mm, 50.8250 mm): 15 için [OPEN_RX_CX] U3 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(35.7750 mm, 65.0000 mm): 2 için [OPEN_CX] C18 ayak F.Cu
+    @(42.4750 mm, 52.0950 mm): 14 için [OPEN_CX] U3 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(41.5000 mm, 81.0500 mm): B7 için [USB_D-] J5 ayak F.Cu
+    @(42.2500 mm, 79.8000 mm): A7 için [USB_D-] J5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.2500 mm, 79.8000 mm): A7 için [USB_D-] J5 ayak F.Cu
+    @(47.1750 mm, 45.0000 mm): 1 için [USB_D-] R6 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.7500 mm, 79.8000 mm): A4 için [USB_VBUS] J5 ayak F.Cu
+    @(40.5000 mm, 81.0500 mm): B9 için [USB_VBUS] J5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(43.2500 mm, 79.8000 mm): A9 için [USB_VBUS] J5 ayak F.Cu
+    @(40.7500 mm, 79.8000 mm): A4 için [USB_VBUS] J5 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(43.5000 mm, 81.0500 mm): B4 için [USB_VBUS] J5 ayak F.Cu
+    @(43.2500 mm, 79.8000 mm): A9 için [USB_VBUS] J5 ayak F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -1,0 +1,171 @@
+** Drc report for DRAFT-FAC-IO-Ethernet-2relay-layout-v3.kicad_pcb **
+** Created on 2026-11-14T17:37:50 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 42 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: tahta kurulum kısıtlamaları avlu; error
+    @(90.0000 mm, 45.0000 mm): Ayak İzi J3
+    @(72.0000 mm, 45.0000 mm): Ayak İzi K1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(77.0800 mm, 47.5400 mm): 9'in Delik İçi Kaplamalı Geçit pedi [<no net>] K1
+    @(90.0000 mm, 45.0000 mm): Ayak İzi J3
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(77.0800 mm, 45.0000 mm): 10'in Delik İçi Kaplamalı Geçit pedi [<no net>] K1
+    @(90.0000 mm, 45.0000 mm): Ayak İzi J3
+[courtyards_overlap]: Courtyards overlap
+    Rule: tahta kurulum kısıtlamaları avlu; error
+    @(14.0000 mm, 40.0000 mm): Ayak İzi J1
+    @(34.0000 mm, 39.0000 mm): Ayak İzi U2
+[courtyards_overlap]: Courtyards overlap
+    Rule: tahta kurulum kısıtlamaları avlu; error
+    @(90.0000 mm, 63.0000 mm): Ayak İzi J4
+    @(72.0000 mm, 63.0000 mm): Ayak İzi K2
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(77.0800 mm, 65.5400 mm): 9'in Delik İçi Kaplamalı Geçit pedi [<no net>] K2
+    @(90.0000 mm, 63.0000 mm): Ayak İzi J4
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(77.0800 mm, 63.0000 mm): 10'in Delik İçi Kaplamalı Geçit pedi [<no net>] K2
+    @(90.0000 mm, 63.0000 mm): Ayak İzi J4
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(47.8600 mm, 13.6500 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(47.8600 mm, 14.7500 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(48.4100 mm, 13.1000 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(48.4100 mm, 14.2000 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(48.4100 mm, 15.3000 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(48.9600 mm, 13.6500 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(48.9600 mm, 14.7500 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(49.5100 mm, 13.1000 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(49.5100 mm, 14.2000 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(49.5100 mm, 15.3000 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(50.0600 mm, 13.6500 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[drill_out_of_range]: Delik boyutu aralık dışında (tahta kurulum kısıtlamaları minimum delik 0.3000 mm; gerçek 0.2000 mm)
+    Rule: tahta kurulum kısıtlamaları; error
+    @(50.0600 mm, 14.7500 mm): 19'in Delik İçi Kaplamalı Geçit pedi [<no net>] U1
+[text_height]: Metin yüksekliği aralık dışında (tahta kurulum kısıtlamaları ipek metin yüksekliği min yükseklik 0.8000 mm; gerçek 0.7500 mm)
+    Rule: tahta kurulum kısıtlamaları ipek metin yüksekliği; warning
+    @(34.0000 mm, 46.0000 mm): W5500 ETHERNET CTRL üzerinde Baskı Devre metni 'F.Silkscreen'
+[text_height]: Metin yüksekliği aralık dışında (tahta kurulum kısıtlamaları ipek metin yüksekliği min yükseklik 0.8000 mm; gerçek 0.7500 mm)
+    Rule: tahta kurulum kısıtlamaları ipek metin yüksekliği; warning
+    @(51.0000 mm, 43.0000 mm): OPEN PULSE LIMIT üzerinde Baskı Devre metni 'F.Silkscreen'
+[text_height]: Metin yüksekliği aralık dışında (tahta kurulum kısıtlamaları ipek metin yüksekliği min yükseklik 0.8000 mm; gerçek 0.7500 mm)
+    Rule: tahta kurulum kısıtlamaları ipek metin yüksekliği; warning
+    @(51.0000 mm, 60.0000 mm): CLOSE PULSE LIMIT üzerinde Baskı Devre metni 'F.Silkscreen'
+[silk_overlap]: Silkscreen clearance
+    Rule: tahta kurulum kısıtlamaları ipek; warning
+    @(37.0000 mm, 74.5000 mm): Bölüm'si SW1'in F.Silkscreen üzerinde
+    @(36.0000 mm, 75.0000 mm): RESET üzerinde Baskı Devre metni 'F.Silkscreen'
+[silk_overlap]: Silkscreen clearance
+    Rule: tahta kurulum kısıtlamaları ipek; warning
+    @(46.0000 mm, 75.0000 mm): BOOT üzerinde Baskı Devre metni 'F.Silkscreen'
+    @(47.0000 mm, 74.5000 mm): Bölüm'si SW2'in F.Silkscreen üzerinde
+[silk_overlap]: Silkscreen clearance
+    Rule: tahta kurulum kısıtlamaları ipek; warning
+    @(7.3400 mm, 73.1700 mm): Bölüm'si J2'in F.Silkscreen üzerinde
+    @(10.0000 mm, 64.0000 mm): DC INPUT üzerinde Baskı Devre metni 'F.Silkscreen'
+[silk_overlap]: Silkscreen clearance
+    Rule: tahta kurulum kısıtlamaları ipek; warning
+    @(7.3400 mm, 64.4800 mm): Bölüm'si J2'in F.Silkscreen üzerinde
+    @(10.0000 mm, 64.0000 mm): DC INPUT üzerinde Baskı Devre metni 'F.Silkscreen'
+[silk_overlap]: Silkscreen clearance
+    Rule: tahta kurulum kısıtlamaları ipek; warning
+    @(10.0000 mm, 64.0000 mm): DC INPUT üzerinde Baskı Devre metni 'F.Silkscreen'
+    @(12.5400 mm, 63.4800 mm): J2 referans alanı
+[silk_overlap]: Silkscreen clearance
+    Rule: tahta kurulum kısıtlamaları ipek; warning
+    @(78.4000 mm, 43.7000 mm): Bölüm'si K1'in F.Silkscreen üzerinde
+    @(92.6600 mm, 47.5500 mm): Bölüm'si J3'in F.Silkscreen üzerinde
+[silk_overlap]: Silkscreen clearance
+    Rule: tahta kurulum kısıtlamaları ipek; warning
+    @(78.4000 mm, 43.7000 mm): Bölüm'si K1'in F.Silkscreen üzerinde
+    @(92.6600 mm, 49.5200 mm): Bölüm'si J3'in F.Silkscreen üzerinde
+[silk_overlap]: Silkscreen clearance
+    Rule: tahta kurulum kısıtlamaları ipek; warning
+    @(78.4000 mm, 61.7000 mm): Bölüm'si K2'in F.Silkscreen üzerinde
+    @(92.6600 mm, 65.5500 mm): Bölüm'si J4'in F.Silkscreen üzerinde
+[silk_overlap]: Silkscreen clearance
+    Rule: tahta kurulum kısıtlamaları ipek; warning
+    @(78.4000 mm, 61.7000 mm): Bölüm'si K2'in F.Silkscreen üzerinde
+    @(92.6600 mm, 67.5200 mm): Bölüm'si J4'in F.Silkscreen üzerinde
+[silk_overlap]: Silkscreen clearance
+    Rule: tahta kurulum kısıtlamaları ipek; warning
+    @(77.1800 mm, 49.5200 mm): Bölüm'si J3'in F.Silkscreen üzerinde
+    @(70.6000 mm, 43.7000 mm): Bölüm'si K1'in F.Silkscreen üzerinde
+[silk_overlap]: Silkscreen clearance
+    Rule: tahta kurulum kısıtlamaları ipek; warning
+    @(77.1800 mm, 67.5200 mm): Bölüm'si J4'in F.Silkscreen üzerinde
+    @(70.6000 mm, 61.7000 mm): Bölüm'si K2'in F.Silkscreen üzerinde
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(33.8000 mm, 36.2350 mm): Bölüm'si J1'in F.Silkscreen üzerinde
+    @(29.8375 mm, 36.2500 mm): 1 için [<no net>] U2 ayak F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(33.8000 mm, 52.6550 mm): Bölüm'si J1'in F.Silkscreen üzerinde
+    @(33.7500 mm, 43.1625 mm): 18 için [<no net>] U2 ayak F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(14.0000 mm, 49.0000 mm): ETHERNET üzerinde Baskı Devre metni 'F.Silkscreen'
+    @(16.5400 mm, 48.8900 mm): 8'in Delik İçi Kaplamalı Geçit pedi [<no net>] J1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(92.6600 mm, 47.5500 mm): Bölüm'si J3'in F.Silkscreen üzerinde
+    @(77.0800 mm, 47.5400 mm): 9'in Delik İçi Kaplamalı Geçit pedi [<no net>] K1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(92.6600 mm, 65.5500 mm): Bölüm'si J4'in F.Silkscreen üzerinde
+    @(77.0800 mm, 65.5400 mm): 9'in Delik İçi Kaplamalı Geçit pedi [<no net>] K2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(77.1800 mm, 49.5200 mm): Bölüm'si J3'in F.Silkscreen üzerinde
+    @(77.0800 mm, 47.5400 mm): 9'in Delik İçi Kaplamalı Geçit pedi [<no net>] K1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(77.1800 mm, 49.5200 mm): Bölüm'si J3'in F.Silkscreen üzerinde
+    @(77.0800 mm, 45.0000 mm): 10'in Delik İçi Kaplamalı Geçit pedi [<no net>] K1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(77.1800 mm, 67.5200 mm): Bölüm'si J4'in F.Silkscreen üzerinde
+    @(77.0800 mm, 65.5400 mm): 9'in Delik İçi Kaplamalı Geçit pedi [<no net>] K2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(77.1800 mm, 67.5200 mm): Bölüm'si J4'in F.Silkscreen üzerinde
+    @(77.0800 mm, 63.0000 mm): 10'in Delik İçi Kaplamalı Geçit pedi [<no net>] K2
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

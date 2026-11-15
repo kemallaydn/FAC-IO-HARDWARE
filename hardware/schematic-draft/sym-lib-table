@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "FAC") (type "KiCad") (uri "${KIPRJMOD}/fac_io_draft.kicad_sym") (options "") (descr "FAC IO draft custom symbols")))

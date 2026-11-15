@@ -1,0 +1,2855 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/furkan/Projeler/FAC-IO-HARDWARE/hardware/schematic-draft/DRAFT-FAC-IO-Ethernet-2relay.kicad_sch</source>
+    <date>2026-11-15T17:25:33</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>FAC-IO Ethernet 2-Relay — Electrical Draft</title>
+        <company>FAC Access</company>
+        <rev>DRAFT-0.1</rev>
+        <date>2026-11-14</date>
+        <source>DRAFT-FAC-IO-Ethernet-2relay.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>22uF 25V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d56323a1-e5ee-42e1-a854-4636d2fe7220</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100nF 50V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c838c024-dd67-41e4-bdc4-a0c9b37bf621</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100nF BOOT</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96990052-ef2c-4985-a39e-0f44204d9094</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>22uF 6.3V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d1a0199c-f332-4e03-bc5f-9e92676c900a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>22uF 6.3V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7e916f1b-a120-474a-af8f-9f5a84549505</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100nF 16V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1fa218bf-bd95-4b4e-ba61-cb18db14ce01</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>Crystal load capacitor; derive from CL and layout</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>19d7efeb-c600-445b-9fdf-b3f3133c46dc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>Crystal load capacitor; derive from CL and layout</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e9bb29b-febe-4d8f-ba3f-134df0ba581e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>1uF reset delay</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42b70b46-9612-47f6-85de-38506de27159</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>4.7uF TOCAP</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>045544ea-1312-4153-9286-a1a4a54b18e4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>10nF 1V2O</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c72d15a7-8cc4-464a-a091-6685af7dd084</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>100nF W5500 decoupling</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f99601be-3a73-49d2-b785-6de6b0a905ae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>10uF W5500 bulk</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>91802370-3ff3-4f36-be9f-b5f4d1a2e0b3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>18pF crystal cap</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ae49273f-320a-4a3b-95c8-ed0e1dc565fc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>18pF crystal cap</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a1ff7fc1-2173-41fb-ab02-5549afd8b00c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>6.8nF RX AC coupling</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d531f0aa-e9bf-4bb0-b9c0-0ab097daf869</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>6.8nF RX AC coupling</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b7d28194-0c59-47f1-928c-c51187e57f32</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>OPEN pulse C (TBD)</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>80d91b59-0912-4ddb-970d-e64bc9d1ef61</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>CLOSE pulse C (TBD)</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6f69d20d-f220-4c24-a726-5e77bc640e41</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>1nF 2kV chassis coupling</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c17d2656-68ac-40c9-b120-889af7b337da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>100nF W5500 AVDD</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>809fa490-34df-4db7-a725-42afb9d15da3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>1uF W5500 AVDD</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08566228-1236-4a7b-acef-77ac804ac294</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>100nF supervisor decoupling</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b875ffb8-b50e-41ff-b137-2e125efeb35e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>10nF RX termination midpoint bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57975208-f6d1-4761-a47f-4e00045e8d08</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>22nF TX center-tap bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e65f6f7e-aaac-47c7-b810-f412c9d6c325</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>SS34 reverse protection</value>
+      <footprint>Diode_SMD:D_SMA</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="D" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b2b3f5b-b1f7-4627-860c-a3c6ebe9120f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>SMAJ15A TVS</value>
+      <footprint>Diode_SMD:D_SMB</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SMB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="D" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b5077cb-853c-4331-8aaf-5e654d39f230</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>SS34 catch diode</value>
+      <footprint>Diode_SMD:D_SMA</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="D" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ca39b7d0-92a5-4c2e-974d-13ece4ea8723</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>OPEN coil flyback</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="D" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c03bb990-8d13-47e6-840e-ed5f4345ec9b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>CLOSE coil flyback</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="D" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c283b8f7-de34-4032-936d-51706f0b469b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>1A fuse (TBD MPN)</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d0e00a95-22c6-4417-b7a3-67b5527f5c2e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>HR911105A MagJack</value>
+      <footprint>Connector_RJ:RJ45_Hanrun_HR911105A_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Connector_RJ:RJ45_Hanrun_HR911105A_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="HR911105A" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72250445-f570-46dc-b275-14d02b9be512</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="11"/>
+            <pin num="SH"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="12"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>12V DC IN</value>
+      <footprint>TerminalBlock_RND:TerminalBlock_RND_205-00232_1x02_P5.08mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">TerminalBlock_RND:TerminalBlock_RND_205-00232_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="J2" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a8e7e6a-1bbb-4673-a99a-3df519649cb2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>OPEN dry contact</value>
+      <footprint>TerminalBlock_RND:TerminalBlock_RND_205-00232_1x02_P5.08mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">TerminalBlock_RND:TerminalBlock_RND_205-00232_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="J2P" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cd3fb1da-6b13-492b-804c-8ba2bd58c31e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>CLOSE dry contact</value>
+      <footprint>TerminalBlock_RND:TerminalBlock_RND_205-00232_1x02_P5.08mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">TerminalBlock_RND:TerminalBlock_RND_205-00232_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="J2Q" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d63ea741-c4bc-4567-abe9-a82d7fc5fb48</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>USB-C service</value>
+      <footprint>Connector_USB:USB_C_Receptacle_Amphenol_124019772112A</footprint>
+      <fields>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_Amphenol_124019772112A</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="USB_C" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a2fefc77-7bbd-43c6-8baa-876b3bb7968b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A5"/>
+            <pin num="A7"/>
+            <pin num="A9"/>
+            <pin num="B1"/>
+            <pin num="B5"/>
+            <pin num="B7"/>
+            <pin num="B9"/>
+            <pin num="SH"/>
+            <pin num="A4"/>
+            <pin num="A6"/>
+            <pin num="A8"/>
+            <pin num="A12"/>
+            <pin num="B4"/>
+            <pin num="B6"/>
+            <pin num="B8"/>
+            <pin num="B12"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>UART TX test pad</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="RTEST" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1b50cc8d-b01a-423a-b248-4a22b09396b0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>UART RX test pad</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="RTEST" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b90e719-f3a6-4ad8-87be-161d29dfaf77</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="K1">
+      <value>G5V-1-DC3 OPEN</value>
+      <footprint>Relay_THT:Relay_SPDT_Omron_G5V-1</footprint>
+      <fields>
+        <field name="Footprint">Relay_THT:Relay_SPDT_Omron_G5V-1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="G5V-1" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>de9e7b42-4090-4bf9-b78c-235e4d60775e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="9"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="K2">
+      <value>G5V-1-DC3 CLOSE</value>
+      <footprint>Relay_THT:Relay_SPDT_Omron_G5V-1</footprint>
+      <fields>
+        <field name="Footprint">Relay_THT:Relay_SPDT_Omron_G5V-1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="G5V-1" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bd03fd58-308c-471d-b81f-76b107416977</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="5"/>
+            <pin num="9"/>
+            <pin num="2"/>
+            <pin num="6"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>10uH shielded</value>
+      <footprint>Inductor_SMD:L_Coilcraft_XAL5050-XXX</footprint>
+      <fields>
+        <field name="Footprint">Inductor_SMD:L_Coilcraft_XAL5050-XXX</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="L" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f43291fc-f90d-4456-a62b-7f75e8c39158</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L3">
+      <value>Ferrite 600R@100MHz AVDD</value>
+      <footprint>Inductor_SMD:L_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Inductor_SMD:L_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="L" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2520c9a3-3da0-45ac-94ee-21d8a210ce8f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L4">
+      <value>24nH XTAL_P series starting option; MPN TBD</value>
+      <footprint>Inductor_SMD:L_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Inductor_SMD:L_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="L" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b1143e2a-2760-4e3e-898a-485f6012d853</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>AO3400A OPEN</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-3</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="AO3400A" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a2144b6d-49e1-4db9-9931-efe9ca76cd2d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>AO3400A CLOSE</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-3</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="AO3400A" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e9eedeef-b2de-42fa-bed4-b2d6aa067aed</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>45.3k 1% FB top</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f2331767-4461-4b36-bcbc-f095f3913b06</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10.0k 1% FB bottom</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08710270-6e06-48ad-8de0-fc7c73d17214</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k RESET_N pull-up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d00be51f-1376-44a9-b2d5-86d4bf43f21a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k BOOT pull-up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>14f4ee2d-db20-489b-b46d-84979578e71b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>22R USB D+</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a6cb662c-7a74-484e-9b88-4e59635d28da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>22R USB D-</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ce99d452-c7bf-45f9-ba62-914f20c7de6f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>5.1k CC1</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6a897340-4223-40f1-a1ea-93855ad8c023</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>5.1k CC2</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8353b805-e60f-4b8b-8ae6-507cb55d8faa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>12.4k 1% EXRES1</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>442a470f-2fa5-476d-9388-644c7b5876b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>1M crystal feedback (verify ref)</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e3a2be07-fdc0-466c-8da0-73cdc219a3bf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>1k LED series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>33183255-e6ac-402f-bc19-a097a8647abf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>1k LED series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9dfc254f-6fa6-4643-81fc-2ffa5a39e7cc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>49R9 1% RX termination</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4a545cd1-86a4-49b5-83fd-f48051075f7f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>49R9 1% RX termination</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4fdd38a9-2813-439b-a5ce-a35244a42c85</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>OPEN pulse R (TBD)</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7eb5d1b2-63fe-445d-994a-bd46f2c31f84</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>CLOSE pulse R (TBD)</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>73275176-085b-4b7b-a37b-760520e26db6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>100R gate</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>44db7752-2fad-4ba9-80ad-329774ebb9b3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>100k gate pulldown</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c791cc6-9a01-4333-bb95-1ae053b5f379</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>100R gate</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57944204-52b8-47e2-8f56-9d33c4131f7c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>100k gate pulldown</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7cf58f0e-efa0-488b-a6ea-7f0f063d717b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>100k OPEN request pull-down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dfac6ea6-2b3e-430e-901b-0e364c732c3e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>100k CLOSE request pull-down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>28da8ef9-528b-4cee-951c-8a8cc69de6db</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>100k 1% EN divider top</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea684fd9-8183-45b6-a1e7-dade768f0f02</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>22k 1% EN divider bottom</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>751b4274-a343-4b64-8e31-fd81e9dec42a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>49R9 1% TX bias</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>161aa05b-1682-4d9d-8546-6587d6b7a4ee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R26">
+      <value>49R9 1% TX bias</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>420ec967-a6d3-4f3b-80cf-459e72a04476</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R27">
+      <value>10R TX center-tap feed</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="R" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f613f8dc-84f6-4a60-a3f3-6a9354234f80</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>RESET</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="SW" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c82c0404-ae73-4b5a-95ef-30cf51a48fdc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>BOOT</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <fields>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="SW" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d72ad494-a819-420c-bdcb-f216a45067ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>ESP32-C3FH4X</value>
+      <footprint>Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.3x3.3mm</footprint>
+      <fields>
+        <field name="Footprint">Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.3x3.3mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="ESP32-C3FH4X" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>593f19c7-119d-473d-809e-21db1cdab68b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="15"/>
+            <pin num="17"/>
+            <pin num="19"/>
+            <pin num="21"/>
+            <pin num="23"/>
+            <pin num="25"/>
+            <pin num="27"/>
+            <pin num="29"/>
+            <pin num="31"/>
+            <pin num="33"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="12"/>
+            <pin num="14"/>
+            <pin num="16"/>
+            <pin num="18"/>
+            <pin num="20"/>
+            <pin num="22"/>
+            <pin num="24"/>
+            <pin num="26"/>
+            <pin num="28"/>
+            <pin num="30"/>
+            <pin num="32"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>W5500</value>
+      <footprint>Package_QFP:LQFP-48_7x7mm_P0.5mm</footprint>
+      <fields>
+        <field name="Footprint">Package_QFP:LQFP-48_7x7mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="W5500" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4a27484e-90d0-498b-b3d9-dbbd70dc88e7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="15"/>
+            <pin num="17"/>
+            <pin num="19"/>
+            <pin num="21"/>
+            <pin num="23"/>
+            <pin num="25"/>
+            <pin num="27"/>
+            <pin num="29"/>
+            <pin num="31"/>
+            <pin num="33"/>
+            <pin num="35"/>
+            <pin num="37"/>
+            <pin num="39"/>
+            <pin num="41"/>
+            <pin num="43"/>
+            <pin num="45"/>
+            <pin num="47"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="12"/>
+            <pin num="14"/>
+            <pin num="16"/>
+            <pin num="18"/>
+            <pin num="20"/>
+            <pin num="22"/>
+            <pin num="24"/>
+            <pin num="26"/>
+            <pin num="28"/>
+            <pin num="30"/>
+            <pin num="32"/>
+            <pin num="34"/>
+            <pin num="36"/>
+            <pin num="38"/>
+            <pin num="40"/>
+            <pin num="42"/>
+            <pin num="44"/>
+            <pin num="46"/>
+            <pin num="48"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>CD74HC221M96</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="CD74HC221" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>89feca2c-da64-4667-8260-6a0f8298f87b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="15"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="12"/>
+            <pin num="14"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TPS54302DDCR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="TPS54302" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1235f12e-d037-4194-80fc-81bab0c91184</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>TLV803ED29DBZR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="TLV803E" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4eccd35e-6725-45de-863b-b356c08fa428</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>TPD2E2U06DCKR USB 2.0 ESD array</value>
+      <footprint>Package_TO_SOT_SMD:SOT-323_SC-70</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-323_SC-70</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="TPD2E2U06" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2e81f5d3-6bea-4332-9c0d-4e972a3bf591</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Y1">
+      <value>40MHz crystal, ±10ppm (CL/MPN TBD)</value>
+      <footprint>Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm</footprint>
+      <fields>
+        <field name="Footprint">Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="XTAL" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc97d7cc-b44d-4d5a-a528-2a1916bf9513</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Y2">
+      <value>25MHz crystal</value>
+      <footprint>Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm</footprint>
+      <fields>
+        <field name="Footprint">Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="FAC" part="XTAL" description=""/>
+      <property name="Sheetname" value="Kök"/>
+      <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8df27d50-4853-4982-8d57-e7d6cdf38655</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="FAC" part="AO3400A">
+      <docs>https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf</docs>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">AO3400A</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-3</field>
+        <field name="Datasheet">https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GATE" type="input"/>
+        <pin num="2" name="SOURCE" type="passive"/>
+        <pin num="3" name="DRAIN" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="CD74HC221">
+      <docs>https://www.ti.com/lit/ds/symlink/cd74hc221.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">CD74HC221M96</field>
+        <field name="Footprint">Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/cd74hc221.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A_N" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="1R_N" type="input"/>
+        <pin num="4" name="1Q_N" type="output"/>
+        <pin num="5" name="2Q" type="output"/>
+        <pin num="6" name="2CX" type="passive"/>
+        <pin num="7" name="2RX_CX" type="passive"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="2A_N" type="input"/>
+        <pin num="10" name="2B" type="input"/>
+        <pin num="11" name="2R_N" type="input"/>
+        <pin num="12" name="2Q_N" type="output"/>
+        <pin num="13" name="1Q" type="output"/>
+        <pin num="14" name="1CX" type="passive"/>
+        <pin num="15" name="1RX_CX" type="passive"/>
+        <pin num="16" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="D">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D</field>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="ESP32-C3FH4X">
+      <docs>https://documentation.espressif.com/esp32-c3_datasheet_en.html</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESP32-C3FH4X</field>
+        <field name="Footprint">Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.3x3.3mm</field>
+        <field name="Datasheet">https://documentation.espressif.com/esp32-c3_datasheet_en.html</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="LNA_IN" type="input"/>
+        <pin num="2" name="VDD3P3" type="power_in"/>
+        <pin num="3" name="VDD3P3" type="power_in"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="NC" type="no_connect"/>
+        <pin num="6" name="GPIO2" type="bidirectional"/>
+        <pin num="7" name="CHIP_EN" type="input"/>
+        <pin num="8" name="GPIO3" type="bidirectional"/>
+        <pin num="9" name="MTMS_GPIO4" type="bidirectional"/>
+        <pin num="10" name="MTDI_GPIO5" type="bidirectional"/>
+        <pin num="11" name="VDD3P3_RTC" type="power_in"/>
+        <pin num="12" name="MTCK_GPIO6" type="bidirectional"/>
+        <pin num="13" name="MTDO_GPIO7" type="bidirectional"/>
+        <pin num="14" name="GPIO8" type="bidirectional"/>
+        <pin num="15" name="GPIO9_BOOT" type="bidirectional"/>
+        <pin num="16" name="GPIO10" type="bidirectional"/>
+        <pin num="17" name="VDD3P3_CPU" type="power_in"/>
+        <pin num="18" name="VDD_SPI" type="power_in"/>
+        <pin num="19" name="NC" type="no_connect"/>
+        <pin num="20" name="NC" type="no_connect"/>
+        <pin num="21" name="NC" type="no_connect"/>
+        <pin num="22" name="NC" type="no_connect"/>
+        <pin num="23" name="NC" type="no_connect"/>
+        <pin num="24" name="NC" type="no_connect"/>
+        <pin num="25" name="GPIO18_USB_D-" type="bidirectional"/>
+        <pin num="26" name="GPIO19_USB_D+" type="bidirectional"/>
+        <pin num="27" name="U0RXD" type="bidirectional"/>
+        <pin num="28" name="U0TXD" type="bidirectional"/>
+        <pin num="29" name="XTAL_N" type="input"/>
+        <pin num="30" name="XTAL_P" type="input"/>
+        <pin num="31" name="VDDA" type="power_in"/>
+        <pin num="32" name="VDDA" type="power_in"/>
+        <pin num="33" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="G5V-1">
+      <docs>https://omronfs.omron.com/en_US/ecb/products/pdf/en-g5v_1.pdf</docs>
+      <fields>
+        <field name="Reference">K</field>
+        <field name="Value">G5V-1-DC3</field>
+        <field name="Footprint">Relay_THT:Relay_SPDT_Omron_G5V-1</field>
+        <field name="Datasheet">https://omronfs.omron.com/en_US/ecb/products/pdf/en-g5v_1.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="passive"/>
+        <pin num="2" name="COIL_A" type="passive"/>
+        <pin num="5" name="COM" type="passive"/>
+        <pin num="6" name="COM_DUP" type="passive"/>
+        <pin num="9" name="COIL_B" type="passive"/>
+        <pin num="10" name="NO" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="HR911105A">
+      <docs>https://lcsc.com/datasheet/lcsc_datasheet_Zhongshan-HanRun-Elec-HR911105A_C12074.pdf</docs>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">HR911105A</field>
+        <field name="Footprint">Connector_RJ:RJ45_Hanrun_HR911105A_Horizontal</field>
+        <field name="Datasheet">https://lcsc.com/datasheet/lcsc_datasheet_Zhongshan-HanRun-Elec-HR911105A_C12074.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TD+" type="passive"/>
+        <pin num="2" name="TD-" type="passive"/>
+        <pin num="3" name="RD+" type="passive"/>
+        <pin num="4" name="TX_CT" type="passive"/>
+        <pin num="5" name="RX_CT" type="passive"/>
+        <pin num="6" name="RD-" type="passive"/>
+        <pin num="7" name="NC" type="no_connect"/>
+        <pin num="8" name="CHASSIS_GND" type="passive"/>
+        <pin num="9" name="LED_GREEN_A" type="passive"/>
+        <pin num="10" name="LED_GREEN_K" type="passive"/>
+        <pin num="11" name="LED_YELLOW_K" type="passive"/>
+        <pin num="12" name="LED_YELLOW_A" type="passive"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="J2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Power input</field>
+        <field name="Footprint">TerminalBlock_RND:TerminalBlock_RND_205-00232_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+12V" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="J2P">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">OPEN dry contact</field>
+        <field name="Footprint">TerminalBlock_RND:TerminalBlock_RND_205-00232_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OPEN_COM" type="passive"/>
+        <pin num="2" name="OPEN_NO" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="J2Q">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CLOSE dry contact</field>
+        <field name="Footprint">TerminalBlock_RND:TerminalBlock_RND_205-00232_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CLOSE_COM" type="passive"/>
+        <pin num="2" name="CLOSE_NO" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="L">
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint">Inductor_SMD:L_Coilcraft_XAL5050-XXX</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="RTEST">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">UART test</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TXD" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="SW">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="TLV803E">
+      <docs>https://www.ti.com/lit/ds/symlink/tlv803e.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV803EB29DBZR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tlv803e.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="RESET_N" type="output"/>
+        <pin num="3" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="TPD2E2U06">
+      <docs>https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPD2E2U06DCKR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-323_SC-70</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IO1" type="passive"/>
+        <pin num="2" name="IO2" type="passive"/>
+        <pin num="3" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="TPS54302">
+      <docs>https://www.ti.com/lit/ds/symlink/tps54302.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS54302DDCR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps54302.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="SW" type="output"/>
+        <pin num="3" name="VIN" type="power_in"/>
+        <pin num="4" name="FB" type="input"/>
+        <pin num="5" name="EN" type="input"/>
+        <pin num="6" name="BOOT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="USB_C">
+      <docs>https://www.amphenol-cs.com/product/124019772112a.html</docs>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Amphenol 124019772112A</field>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_Amphenol_124019772112A</field>
+        <field name="Datasheet">https://www.amphenol-cs.com/product/124019772112a.html</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="D+" type="passive"/>
+        <pin num="A7" name="D-" type="passive"/>
+        <pin num="A8" name="SBU1" type="no_connect"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="D+" type="passive"/>
+        <pin num="B7" name="D-" type="passive"/>
+        <pin num="B8" name="SBU2" type="no_connect"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="W5500">
+      <docs>https://docs.wiznet.io/Product/Chip/Ethernet/W5500/datasheet</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">W5500</field>
+        <field name="Footprint">Package_QFP:LQFP-48_7x7mm_P0.5mm</field>
+        <field name="Datasheet">https://docs.wiznet.io/Product/Chip/Ethernet/W5500/datasheet</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TXN" type="output"/>
+        <pin num="2" name="TXP" type="output"/>
+        <pin num="3" name="AGND" type="power_in"/>
+        <pin num="4" name="AVDD" type="power_in"/>
+        <pin num="5" name="RXN" type="input"/>
+        <pin num="6" name="RXP" type="input"/>
+        <pin num="7" name="DNC" type="no_connect"/>
+        <pin num="8" name="AVDD" type="power_in"/>
+        <pin num="9" name="AGND" type="power_in"/>
+        <pin num="10" name="EXRES1" type="passive"/>
+        <pin num="11" name="AVDD" type="power_in"/>
+        <pin num="12" name="NC" type="no_connect"/>
+        <pin num="13" name="NC" type="no_connect"/>
+        <pin num="14" name="AGND" type="power_in"/>
+        <pin num="15" name="AVDD" type="power_in"/>
+        <pin num="16" name="AGND" type="power_in"/>
+        <pin num="17" name="AVDD" type="power_in"/>
+        <pin num="18" name="VBG_NC" type="no_connect"/>
+        <pin num="19" name="AGND" type="power_in"/>
+        <pin num="20" name="TOCAP" type="passive"/>
+        <pin num="21" name="AVDD" type="power_in"/>
+        <pin num="22" name="1V2O" type="output"/>
+        <pin num="23" name="RSVD_GND" type="input"/>
+        <pin num="24" name="SPDLED" type="output"/>
+        <pin num="25" name="LINKLED" type="output"/>
+        <pin num="26" name="DUPLED" type="output"/>
+        <pin num="27" name="ACTLED" type="output"/>
+        <pin num="28" name="VDD" type="power_in"/>
+        <pin num="29" name="GND" type="power_in"/>
+        <pin num="30" name="XI_CLKIN" type="input"/>
+        <pin num="31" name="XO" type="output"/>
+        <pin num="32" name="SCSn" type="input"/>
+        <pin num="33" name="SCLK" type="input"/>
+        <pin num="34" name="MISO" type="output"/>
+        <pin num="35" name="MOSI" type="input"/>
+        <pin num="36" name="INTn" type="output"/>
+        <pin num="37" name="RSTn" type="input"/>
+        <pin num="38" name="RSVD_NC" type="no_connect"/>
+        <pin num="39" name="RSVD_NC" type="no_connect"/>
+        <pin num="40" name="RSVD_NC" type="no_connect"/>
+        <pin num="41" name="RSVD_NC" type="no_connect"/>
+        <pin num="42" name="RSVD_NC" type="no_connect"/>
+        <pin num="43" name="PMODE2" type="input"/>
+        <pin num="44" name="PMODE1" type="input"/>
+        <pin num="45" name="PMODE0" type="input"/>
+        <pin num="46" name="NC" type="no_connect"/>
+        <pin num="47" name="NC" type="no_connect"/>
+        <pin num="48" name="AGND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="FAC" part="XTAL">
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">Crystal</field>
+        <field name="Footprint">Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="FAC">
+      <uri>${KIPRJMOD}/fac_io_draft.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+3V3" class="Default">
+      <node ref="C12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C24" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="K1" pin="2" pinfunction="COIL_A_2" pintype="passive"/>
+      <node ref="K2" pin="2" pinfunction="COIL_A_2" pintype="passive"/>
+      <node ref="L1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="L3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R16" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="VDD3P3_RTC_11" pintype="power_in"/>
+      <node ref="U1" pin="17" pinfunction="VDD3P3_CPU_17" pintype="power_in"/>
+      <node ref="U1" pin="18" pinfunction="VDD_SPI_18" pintype="power_in"/>
+      <node ref="U1" pin="2" pinfunction="VDD3P3_2" pintype="power_in"/>
+      <node ref="U1" pin="3" pinfunction="VDD3P3_3" pintype="power_in"/>
+      <node ref="U1" pin="31" pinfunction="VDDA_31" pintype="power_in"/>
+      <node ref="U1" pin="32" pinfunction="VDDA_32" pintype="power_in"/>
+      <node ref="U2" pin="28" pinfunction="VDD_28" pintype="power_in"/>
+      <node ref="U2" pin="43" pinfunction="PMODE2_43" pintype="input"/>
+      <node ref="U2" pin="44" pinfunction="PMODE1_44" pintype="input"/>
+      <node ref="U2" pin="45" pinfunction="PMODE0_45" pintype="input"/>
+      <node ref="U3" pin="16" pinfunction="VCC_16" pintype="power_in"/>
+      <node ref="U5" pin="3" pinfunction="VDD_3" pintype="power_in"/>
+    </net>
+    <net code="2" name="/+3V3A" class="Default">
+      <node ref="C22" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C23" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="L3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R25" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R26" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R27" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="11" pinfunction="AVDD_11" pintype="power_in"/>
+      <node ref="U2" pin="15" pinfunction="AVDD_15" pintype="power_in"/>
+      <node ref="U2" pin="17" pinfunction="AVDD_17" pintype="power_in"/>
+      <node ref="U2" pin="21" pinfunction="AVDD_21" pintype="power_in"/>
+      <node ref="U2" pin="4" pinfunction="AVDD_4" pintype="power_in"/>
+      <node ref="U2" pin="8" pinfunction="AVDD_8" pintype="power_in"/>
+    </net>
+    <net code="3" name="/+12V_FUSED" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="F1" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="4" name="/+12V_PROT" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R23" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="VIN_3" pintype="power_in"/>
+    </net>
+    <net code="5" name="/+12V_RAW" class="Default">
+      <node ref="F1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="+12V_1" pintype="passive"/>
+    </net>
+    <net code="6" name="/BOOT_N" class="Default">
+      <node ref="R4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="GPIO9_BOOT_15" pintype="bidirectional"/>
+    </net>
+    <net code="7" name="/BUCK_BOOT" class="Default">
+      <node ref="C3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="BOOT_6" pintype="passive"/>
+    </net>
+    <net code="8" name="/BUCK_EN" class="Default">
+      <node ref="R23" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R24" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="EN_5" pintype="input"/>
+    </net>
+    <net code="9" name="/BUCK_FB" class="Default">
+      <node ref="R1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="FB_4" pintype="input"/>
+    </net>
+    <net code="10" name="/BUCK_SW" class="Default">
+      <node ref="C3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="L1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="SW_2" pintype="output"/>
+    </net>
+    <net code="11" name="/CHASSIS_GND" class="Default">
+      <node ref="C21" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="8" pinfunction="CHASSIS_GND_8" pintype="passive"/>
+      <node ref="J1" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="J5" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+    </net>
+    <net code="12" name="/CLOSE_COIL_LOW" class="Default">
+      <node ref="D5" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="K2" pin="9" pinfunction="COIL_B_9" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="DRAIN_3" pintype="passive"/>
+    </net>
+    <net code="13" name="/CLOSE_COM" class="Default">
+      <node ref="J4" pin="1" pinfunction="CLOSE_COM_1" pintype="passive"/>
+      <node ref="K2" pin="5" pinfunction="COM_5" pintype="passive"/>
+      <node ref="K2" pin="6" pinfunction="COM_DUP_6" pintype="passive"/>
+    </net>
+    <net code="14" name="/CLOSE_CX" class="Default">
+      <node ref="C19" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="2CX_6" pintype="passive"/>
+    </net>
+    <net code="15" name="/CLOSE_GATE" class="Default">
+      <node ref="Q2" pin="1" pinfunction="GATE_1" pintype="input"/>
+      <node ref="R19" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R20" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="16" name="/CLOSE_NO" class="Default">
+      <node ref="J4" pin="2" pinfunction="CLOSE_NO_2" pintype="passive"/>
+      <node ref="K2" pin="10" pinfunction="NO_10" pintype="passive"/>
+    </net>
+    <net code="17" name="/CLOSE_PULSE" class="Default">
+      <node ref="R19" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="2Q_5" pintype="output"/>
+    </net>
+    <net code="18" name="/CLOSE_REQ" class="Default">
+      <node ref="R22" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="GPIO10_16" pintype="bidirectional"/>
+      <node ref="U3" pin="10" pinfunction="2B_10" pintype="input"/>
+    </net>
+    <net code="19" name="/CLOSE_RX_CX" class="Default">
+      <node ref="C19" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="2RX_CX_7" pintype="passive"/>
+    </net>
+    <net code="20" name="/ESP_XTAL_N" class="Default">
+      <node ref="C8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="XTAL_N_29" pintype="input"/>
+      <node ref="Y1" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="21" name="/ESP_XTAL_P" class="Default">
+      <node ref="L4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="30" pinfunction="XTAL_P_30" pintype="input"/>
+    </net>
+    <net code="22" name="/ESP_XTAL_P_SERIES" class="Default">
+      <node ref="C7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="L4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="Y1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="23" name="/ETH_CS_N" class="Default">
+      <node ref="U1" pin="13" pinfunction="MTDO_GPIO7_13" pintype="bidirectional"/>
+      <node ref="U2" pin="32" pinfunction="SCSn_32" pintype="input"/>
+    </net>
+    <net code="24" name="/ETH_MISO" class="Default">
+      <node ref="U1" pin="10" pinfunction="MTDI_GPIO5_10" pintype="bidirectional"/>
+      <node ref="U2" pin="34" pinfunction="MISO_34" pintype="output"/>
+    </net>
+    <net code="25" name="/ETH_MOSI" class="Default">
+      <node ref="U1" pin="9" pinfunction="MTMS_GPIO4_9" pintype="bidirectional"/>
+      <node ref="U2" pin="35" pinfunction="MOSI_35" pintype="input"/>
+    </net>
+    <net code="26" name="/ETH_RDN_LINE" class="Default">
+      <node ref="C16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J1" pin="6" pinfunction="RD-_6" pintype="passive"/>
+    </net>
+    <net code="27" name="/ETH_RDN_PHY" class="Default">
+      <node ref="C16" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="RXN_5" pintype="input"/>
+    </net>
+    <net code="28" name="/ETH_RDP_LINE" class="Default">
+      <node ref="C17" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="RD+_3" pintype="passive"/>
+    </net>
+    <net code="29" name="/ETH_RDP_PHY" class="Default">
+      <node ref="C17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R14" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="RXP_6" pintype="input"/>
+    </net>
+    <net code="30" name="/ETH_RX_TERM" class="Default">
+      <node ref="C25" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="5" pinfunction="RX_CT_5" pintype="passive"/>
+      <node ref="R13" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R14" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="31" name="/ETH_SCLK" class="Default">
+      <node ref="U1" pin="12" pinfunction="MTCK_GPIO6_12" pintype="bidirectional"/>
+      <node ref="U2" pin="33" pinfunction="SCLK_33" pintype="input"/>
+    </net>
+    <net code="32" name="/ETH_TDN" class="Default">
+      <node ref="J1" pin="2" pinfunction="TD-_2" pintype="passive"/>
+      <node ref="R25" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="TXN_1" pintype="output"/>
+    </net>
+    <net code="33" name="/ETH_TDP" class="Default">
+      <node ref="J1" pin="1" pinfunction="TD+_1" pintype="passive"/>
+      <node ref="R26" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="TXP_2" pintype="output"/>
+    </net>
+    <net code="34" name="/ETH_TX_CT" class="Default">
+      <node ref="C26" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="TX_CT_4" pintype="passive"/>
+      <node ref="R27" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="35" name="/GND" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C11" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C12" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C13" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C14" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C21" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C22" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C23" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C24" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C25" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C26" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J5" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J5" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J5" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J5" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="SOURCE_2" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="SOURCE_2" pintype="passive"/>
+      <node ref="R18" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R20" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R21" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R22" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R24" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="GND_33" pintype="power_in"/>
+      <node ref="U2" pin="14" pinfunction="AGND_14" pintype="power_in"/>
+      <node ref="U2" pin="16" pinfunction="AGND_16" pintype="power_in"/>
+      <node ref="U2" pin="19" pinfunction="AGND_19" pintype="power_in"/>
+      <node ref="U2" pin="23" pinfunction="RSVD_GND_23" pintype="input"/>
+      <node ref="U2" pin="29" pinfunction="GND_29" pintype="power_in"/>
+      <node ref="U2" pin="3" pinfunction="AGND_3" pintype="power_in"/>
+      <node ref="U2" pin="48" pinfunction="AGND_48" pintype="power_in"/>
+      <node ref="U2" pin="9" pinfunction="AGND_9" pintype="power_in"/>
+      <node ref="U3" pin="1" pinfunction="1A_N_1" pintype="input"/>
+      <node ref="U3" pin="8" pinfunction="GND_8" pintype="power_in"/>
+      <node ref="U3" pin="9" pinfunction="2A_N_9" pintype="input"/>
+      <node ref="U4" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U5" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U6" pin="3" pinfunction="GND_3" pintype="power_in"/>
+    </net>
+    <net code="36" name="/OPEN_COIL_LOW" class="Default">
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="K1" pin="9" pinfunction="COIL_B_9" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="DRAIN_3" pintype="passive"/>
+    </net>
+    <net code="37" name="/OPEN_COM" class="Default">
+      <node ref="J3" pin="1" pinfunction="OPEN_COM_1" pintype="passive"/>
+      <node ref="K1" pin="5" pinfunction="COM_5" pintype="passive"/>
+      <node ref="K1" pin="6" pinfunction="COM_DUP_6" pintype="passive"/>
+    </net>
+    <net code="38" name="/OPEN_CX" class="Default">
+      <node ref="C18" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="14" pinfunction="1CX_14" pintype="passive"/>
+    </net>
+    <net code="39" name="/OPEN_GATE" class="Default">
+      <node ref="Q1" pin="1" pinfunction="GATE_1" pintype="input"/>
+      <node ref="R17" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R18" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="40" name="/OPEN_NO" class="Default">
+      <node ref="J3" pin="2" pinfunction="OPEN_NO_2" pintype="passive"/>
+      <node ref="K1" pin="10" pinfunction="NO_10" pintype="passive"/>
+    </net>
+    <net code="41" name="/OPEN_PULSE" class="Default">
+      <node ref="R17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="13" pinfunction="1Q_13" pintype="output"/>
+    </net>
+    <net code="42" name="/OPEN_REQ" class="Default">
+      <node ref="R21" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="GPIO8_14" pintype="bidirectional"/>
+      <node ref="U3" pin="2" pinfunction="1B_2" pintype="input"/>
+    </net>
+    <net code="43" name="/OPEN_RX_CX" class="Default">
+      <node ref="C18" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="15" pinfunction="1RX_CX_15" pintype="passive"/>
+    </net>
+    <net code="44" name="/RESET_N" class="Default">
+      <node ref="C9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="CHIP_EN_7" pintype="input"/>
+      <node ref="U3" pin="11" pinfunction="2R_N_11" pintype="input"/>
+      <node ref="U3" pin="3" pinfunction="1R_N_3" pintype="input"/>
+      <node ref="U5" pin="2" pinfunction="RESET_N_2" pintype="output"/>
+    </net>
+    <net code="45" name="/RJ45_LED_GREEN_A" class="Default">
+      <node ref="J1" pin="9" pinfunction="LED_GREEN_A_9" pintype="passive"/>
+      <node ref="R11" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="46" name="/RJ45_LED_YELLOW_A" class="Default">
+      <node ref="J1" pin="12" pinfunction="LED_YELLOW_A_12" pintype="passive"/>
+      <node ref="R12" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="47" name="/UART_RX_TEST" class="Default">
+      <node ref="J7" pin="1" pinfunction="TXD_1" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="U0RXD_27" pintype="bidirectional"/>
+    </net>
+    <net code="48" name="/UART_TX_TEST" class="Default">
+      <node ref="J6" pin="1" pinfunction="TXD_1" pintype="passive"/>
+      <node ref="U1" pin="28" pinfunction="U0TXD_28" pintype="bidirectional"/>
+    </net>
+    <net code="49" name="/USB_CC1" class="Default">
+      <node ref="J5" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R7" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="50" name="/USB_CC2" class="Default">
+      <node ref="J5" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R8" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="51" name="/USB_D+" class="Default">
+      <node ref="J5" pin="A6" pinfunction="D+_A6" pintype="passive"/>
+      <node ref="J5" pin="B6" pinfunction="D+_B6" pintype="passive"/>
+      <node ref="R5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U6" pin="1" pinfunction="IO1_1" pintype="passive"/>
+    </net>
+    <net code="52" name="/USB_D+_SOC" class="Default">
+      <node ref="R5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="GPIO19_USB_D+_26" pintype="bidirectional"/>
+    </net>
+    <net code="53" name="/USB_D-" class="Default">
+      <node ref="J5" pin="A7" pinfunction="D-_A7" pintype="passive"/>
+      <node ref="J5" pin="B7" pinfunction="D-_B7" pintype="passive"/>
+      <node ref="R6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U6" pin="2" pinfunction="IO2_2" pintype="passive"/>
+    </net>
+    <net code="54" name="/USB_D-_SOC" class="Default">
+      <node ref="R6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="25" pinfunction="GPIO18_USB_D-_25" pintype="bidirectional"/>
+    </net>
+    <net code="55" name="/USB_VBUS" class="Default">
+      <node ref="J5" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J5" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J5" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J5" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+    </net>
+    <net code="56" name="/W5500_1V2O" class="Default">
+      <node ref="C11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="22" pinfunction="1V2O_22" pintype="output"/>
+    </net>
+    <net code="57" name="/W5500_ACTLED" class="Default">
+      <node ref="J1" pin="10" pinfunction="LED_GREEN_K_10" pintype="passive"/>
+      <node ref="U2" pin="27" pinfunction="ACTLED_27" pintype="output"/>
+    </net>
+    <net code="58" name="/W5500_EXRES" class="Default">
+      <node ref="R9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="EXRES1_10" pintype="passive"/>
+    </net>
+    <net code="59" name="/W5500_INT_N" class="Default">
+      <node ref="U1" pin="8" pinfunction="GPIO3_8" pintype="bidirectional"/>
+      <node ref="U2" pin="36" pinfunction="INTn_36" pintype="output"/>
+    </net>
+    <net code="60" name="/W5500_LINKLED" class="Default">
+      <node ref="J1" pin="11" pinfunction="LED_YELLOW_K_11" pintype="passive"/>
+      <node ref="U2" pin="25" pinfunction="LINKLED_25" pintype="output"/>
+    </net>
+    <net code="61" name="/W5500_RST_N" class="Default">
+      <node ref="U1" pin="6" pinfunction="GPIO2_6" pintype="bidirectional"/>
+      <node ref="U2" pin="37" pinfunction="RSTn_37" pintype="input"/>
+    </net>
+    <net code="62" name="/W5500_TOCAP" class="Default">
+      <node ref="C10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="20" pinfunction="TOCAP_20" pintype="passive"/>
+    </net>
+    <net code="63" name="/W5500_XI" class="Default">
+      <node ref="C15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="30" pinfunction="XI_CLKIN_30" pintype="input"/>
+      <node ref="Y2" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="64" name="/W5500_XO" class="Default">
+      <node ref="C14" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="31" pinfunction="XO_31" pintype="output"/>
+      <node ref="Y2" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="65" name="unconnected-(J1-NC-Pad7)" class="Default">
+      <node ref="J1" pin="7" pinfunction="NC_7" pintype="no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(J5-SBU1-PadA8)" class="Default">
+      <node ref="J5" pin="A8" pinfunction="SBU1_A8" pintype="no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(J5-SBU2-PadB8)" class="Default">
+      <node ref="J5" pin="B8" pinfunction="SBU2_B8" pintype="no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(K1-NC-Pad1)" class="Default">
+      <node ref="K1" pin="1" pinfunction="NC_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(K2-NC-Pad1)" class="Default">
+      <node ref="K2" pin="1" pinfunction="NC_1" pintype="passive+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(U1-LNA_IN-Pad1)" class="Default">
+      <node ref="U1" pin="1" pinfunction="LNA_IN_1" pintype="input+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(U1-NC-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(U1-NC-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="NC_5" pintype="no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(U1-NC-Pad19)" class="Default">
+      <node ref="U1" pin="19" pinfunction="NC_19" pintype="no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(U1-NC-Pad20)" class="Default">
+      <node ref="U1" pin="20" pinfunction="NC_20" pintype="no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(U1-NC-Pad21)" class="Default">
+      <node ref="U1" pin="21" pinfunction="NC_21" pintype="no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(U1-NC-Pad22)" class="Default">
+      <node ref="U1" pin="22" pinfunction="NC_22" pintype="no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(U1-NC-Pad23)" class="Default">
+      <node ref="U1" pin="23" pinfunction="NC_23" pintype="no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(U1-NC-Pad24)" class="Default">
+      <node ref="U1" pin="24" pinfunction="NC_24" pintype="no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U2-DNC-Pad7)" class="Default">
+      <node ref="U2" pin="7" pinfunction="DNC_7" pintype="no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(U2-DUPLED-Pad26)" class="Default">
+      <node ref="U2" pin="26" pinfunction="DUPLED_26" pintype="output+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(U2-NC-Pad12)" class="Default">
+      <node ref="U2" pin="12" pinfunction="NC_12" pintype="no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(U2-NC-Pad13)" class="Default">
+      <node ref="U2" pin="13" pinfunction="NC_13" pintype="no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(U2-NC-Pad46)" class="Default">
+      <node ref="U2" pin="46" pinfunction="NC_46" pintype="no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U2-NC-Pad47)" class="Default">
+      <node ref="U2" pin="47" pinfunction="NC_47" pintype="no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U2-RSVD_NC-Pad38)" class="Default">
+      <node ref="U2" pin="38" pinfunction="RSVD_NC_38" pintype="no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(U2-RSVD_NC-Pad39)" class="Default">
+      <node ref="U2" pin="39" pinfunction="RSVD_NC_39" pintype="no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(U2-RSVD_NC-Pad40)" class="Default">
+      <node ref="U2" pin="40" pinfunction="RSVD_NC_40" pintype="no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(U2-RSVD_NC-Pad41)" class="Default">
+      <node ref="U2" pin="41" pinfunction="RSVD_NC_41" pintype="no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(U2-RSVD_NC-Pad42)" class="Default">
+      <node ref="U2" pin="42" pinfunction="RSVD_NC_42" pintype="no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(U2-SPDLED-Pad24)" class="Default">
+      <node ref="U2" pin="24" pinfunction="SPDLED_24" pintype="output+no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(U2-VBG_NC-Pad18)" class="Default">
+      <node ref="U2" pin="18" pinfunction="VBG_NC_18" pintype="no_connect"/>
+    </net>
+    <net code="92" name="unconnected-(U3-1Q_N-Pad4)" class="Default">
+      <node ref="U3" pin="4" pinfunction="1Q_N_4" pintype="output+no_connect"/>
+    </net>
+    <net code="93" name="unconnected-(U3-2Q_N-Pad12)" class="Default">
+      <node ref="U3" pin="12" pinfunction="2Q_N_12" pintype="output+no_connect"/>
+    </net>
+  </nets>
+</export>

@@ -1,3 +1,0 @@
-8 ihlal bulundu
-5 bağlantısız öge bulundu
-DRC (Tasarım Kuralı Kontrolü) Raporu /tmp/wiznet-pnp-solid-gnd-errors.json olarak kaydedildi
