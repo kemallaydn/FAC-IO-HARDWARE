@@ -1,6 +1,6 @@
 # FAC-IO ilk parça seçimi — 2026-11-14
 
-Durum: **Mimari ve başlangıç MPN'leri seçildi; şema, footprint eşleşmesi ve ilk kart doğrulaması tamamlanmadı. Üretime gönderilemez.**
+Durum: **Başlangıç mimarisi ve aday MPN'ler mevcut; tedarik/assembly ve elektriksel doğrulama tamamlanmadı. Şema ERC 0/0; ana 2 katmanlı PCB 13, ayrı 4 katmanlı PCB 7 açık bağlantıda. Üretime gönderilemez.**
 
 ## Karar
 
@@ -19,6 +19,10 @@ Durum: **Mimari ve başlangıç MPN'leri seçildi; şema, footprint eşleşmesi 
 | Saha bağlantısı | 3,5 mm veya 5,08 mm adımlı klemens; POWER, OPEN, CLOSE ayrı | OPEN/CLOSE röle kontakları kart beslemesinden galvanik olarak ayrı ve gerilimsiz kalır. Terminal adımı gerçek klemens ve kasa ile mekanik kontrol edilecek. |
 
 ## Bu seçimin sınırları
+
+- Şemadaki buck kapasitörleri C1/C4/C5 için TDK **C3225X7R1H226M250AC** (22 µF, 50 V, X7R, 1210) eşlendi. Üretici nominal değer ve paketi doğruluyor; etkin kapasite, ripple akımı ve regülatör kararlılığı bu devrede hesaplanıp ölçülmeden onaylı değildir. C2 ve diğer küçük bypass kapasitörlerinin exact MPN'leri ayrıca BOM öncesi seçilecek.
+- L1 için yalnız “10 µH shielded” tanımı var; üretici MPN'i, RMS/satürasyon akımı ve DCR seçilmedi. F1, giriş koruması ve ESP32 40 MHz kristal/CL değerleri de üretim BOM'u seviyesinde kesinleşmedi.
+- Omron G5V-1 bobini 3 V nominaldir. Şemadaki 3,3 V sürüş, iki bobin aynı anda enerjiliyken regülatör/termal hesabı ve saha davranışıyla doğrulanana kadar prototip hedefidir.
 
 - 12 V harici regüleli adaptör ürün varsayımıdır; karttan bariyere besleme verilmeyecek. Farklı güç girişi ürün kapsamı değildir.
 - DS-TMG420 için elimizdeki ürün föyü OPEN/CLOSE komut gruplarını gösteriyor, fakat giriş akımı/gerilimi ve kabul edilen darbe süresini belirtmiyor. Bu yüzden çıkışta yalnız kuru kontak kullanılacak; ilk prototipte bariyer girişinin elektriksel sınırları ve 500 ms hedef darbe doğrulanacak.
@@ -40,6 +44,10 @@ Durum: **Mimari ve başlangıç MPN'leri seçildi; şema, footprint eşleşmesi 
 - [JLCPCB PCBA: THT ve karma montaj](https://jlcpcb.com/capabilities/pcb-assembly-capabilities)
 - [LCSC ESP32-C3FH4X C39731285](https://www.lcsc.com/product-detail/C39731285.html), [W5500 C32843](https://jlcpcb.com/partdetail/WIZNET-W5500/C32843), [HR911105A C12074](https://jlcpcb.com/partdetail/12651-HR911105A/C12074), [G5V-1-DC3 C397232](https://www.lcsc.com/product-detail/C397232.html), [CD74HC221M96 C133954](https://www.lcsc.com/product-detail/C133954.html)
 
-## Sıradaki uygulama
+## Kalan uygulama kapıları
 
-Bu MPN'lerle tek entegre KiCad şeması kur; datasheet pinleri ve MPN-footprint eşleşmelerini doğrula; giriş koruması ve timer toleransını hesapla. Sonra mevcut modül tabanlı mekanik taslağı bırakıp şemadan PCB güncelle, gerçek ağlarla ERC/DRC çalıştır. Üretim paketi ancak elektriksel doğrulama ve bariyer ilk-ürün testi sonrasında çıkarılacak.
+1. PCB yerleşim/escape ve bütün ağları tamamla; son KiCad DRC ve şema-netlist/PCB paritesini sıfır açıkla doğrula. Mevcut en iyi 4 katman taslağı U2.1 `ETH_TDN` route edildiğinde 7 açık bağlantıda kaldı; `+3V3A`, `+3V3` ve GND zonları halen açık.
+2. Exact MPN-footprint-assembly eşlemesini her BOM satırı için üretici dokümanı ve gerçek tedarikçi kataloğundan doğrula. Başlangıç kodları sipariş edilebilirlik/stock kabulü anlamına gelmez.
+3. Buck L/C, giriş sigortası/TVS, DC-bias altındaki etkin kapasite, MCU kristali/CL ve 3.3V timer RC toleranslarını hesapla; mümkün olmayan sınırları ölçüm gereksinimi olarak bırak.
+4. PCB üretici stackup/CAM, karma SMT/THT montaj kabiliyeti ve hedef adette toplam maliyet yazılı teyit edilmeden Gerber/BOM/CPL üretime verilmez.
+5. İlk prototipte güç/termal ölçümleri, Ethernet, röle OFF/fail-safe, pulse süresi ve DS-TMG420 kuru-kontak testi tamamlanır. Bu fiziksel testler yapılmadan tasarım üretime hazır veya bariyerle doğrulanmış sayılmaz.

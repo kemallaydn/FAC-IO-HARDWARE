@@ -1,6 +1,6 @@
 # FAC-IO başlangıç mimarisi
 
-Durum: **İlk mimari/MPN seçimi yapıldı; entegre şema ve CAD doğrulaması bekliyor. Ayrıntılar `hardware/component-selection-v2.md` içindedir.**
+Durum: **Bare ESP32-C3 + W5500 + iki kuru-kontak röleli şema mevcut; ERC 0 hata/uyarı. 2 katmanlı PCB 0 kural ihlali / 13 açık; ayrı 4 katmanlı taslakta `ETH_TDN` route edildi ve DRC 0 kural ihlali / 7 açık kaldı. Üretim paketi hazır değil; `+3V3A`, `+3V3`, GND zone bağlantıları, parça/power/timer ve saha doğrulamaları açık. Güncel kayıt: `PROJECT_STATUS.md`.**
 
 ## Sabit bloklar
 
@@ -23,7 +23,7 @@ Seçim ölçütleri: hedef sipariş adedindeki toplam maliyet (PCB, bileşen, SM
 
 ## Kalan doğrulamalar
 
-1. MPN pinleri, üretici footprint'leri, LCSC/JLCPCB parça durumu ve toplam PCBA maliyeti şemaya alınmadan önce doğrulanır.
+1. MPN pinleri, üretici footprint'leri, LCSC/JLCPCB parça durumu ve toplam PCBA maliyeti üretim BOM'u öncesinde doğrulanır.
 2. 12 V harici regüleli besleme varsayımı; ters polarite, aşırı gerilim ve akım korumasıyla devreye alınır.
-3. DS-TMG420 giriş akımı/gerilimi ve kabul edilen tetik süresi ürün föyünde yoktur. Röle çıkışına gerilim uygulanmaz; ilk ürün testi ve timer ölçümü gerekir.
-4. Şema ERC'si geçmeden PCB route edilmez; tüm ağlar bağlanıp DRC ve CAM/gerber kontrolü tamamlanmadan üretim paketi çıkarılmaz.
+3. Hikvision DS-TMG42X kılavuzu `OPEN+/-` ve `CLOSE+/-` kontrol giriş çiftlerini doğrular; röle bu çiftleri potansiyelsiz COM/NO kontakla kapatır, bariyere harici gerilim verilmez. Kılavuz kontak giriş akımı/gerilimini ve kabul edilen tetik süresini vermediği için röle kontak uygunluğu ve timer süresi ilk prototipte doğrulanmalıdır. Kaynak: [resmî kullanıcı kılavuzu, §2.4.1–2.4.3](https://www.hikvision.com/content/dam/hikvision/en/support/how-to/how-to-document/entrance-and-exit-parking/UD30852B-A_Baseline_DS-TMG42X-Series-Barrier-Gate_User-Manual_V1.0.0_20231011.pdf).
+4. Şema ERC'si geçmeden PCB route edilmez; tüm ağlar bağlanıp DRC ve CAM/Gerber kontrolü tamamlanmadan üretim paketi çıkarılmaz. Şema ERC'si temiz; ana PCB'de 13, ayrı 4 katmanlı taslakta 7 açık bağlantı kaldığından bu kapı henüz geçilmedi.

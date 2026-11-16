@@ -1,0 +1,46 @@
+** Drc report for DRAFT-FAC-IO-Ethernet-2relay-4layer-experiment.kicad_pcb **
+** Created on 2026-11-16T13:24:44 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 0 DRC violations **
+
+** Found 7 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(58.2500 mm, 36.1625 mm): 21 için [+3V3A] U2 ayak F.Cu
+    @(56.2500 mm, 35.3892 mm): Yol [+3V3A] F.Cu üzerinde, uzunluk 0.7733 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] In1.Cu üzerinde, öncelik 0
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.4375 mm, 33.2500 mm): Yol [+3V3] F.Cu üzerinde, uzunluk 0.5000 mm
+    @(37.2500 mm, 34.4375 mm): 11 için [+3V3] U1 ayak F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

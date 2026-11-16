@@ -1,30 +1,62 @@
 ** Drc report for DRAFT-FAC-IO-Ethernet-2relay-connected.kicad_pcb **
-** Created on 2026-11-15T17:10:26 **
+** Created on 2026-11-16T13:24:44 **
 ** Report includes: Errors, Warnings, Exclusions **
 
 ** Found 0 DRC violations **
 
-** Found 5 unconnected pads **
+** Found 13 unconnected pads **
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(1.0000 mm, 1.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
-    @(1.0000 mm, 1.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(52.8375 mm, 29.2500 mm): 1 için [ETH_TDN] U2 ayak F.Cu
+    @(49.2777 mm, 45.7819 mm): Yol [ETH_TDN] F.Cu üzerinde, uzunluk 8.2354 mm
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(1.0000 mm, 1.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
-    @(1.0000 mm, 1.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(58.2500 mm, 36.1625 mm): 21 için [+3V3A] U2 ayak F.Cu
+    @(56.2500 mm, 35.3892 mm): Yol [+3V3A] F.Cu üzerinde, uzunluk 0.7733 mm
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(1.0000 mm, 1.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
-    @(1.0000 mm, 1.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(28.3619 mm, 20.5869 mm): Yol [GND] F.Cu üzerinde, uzunluk 3.4126 mm
+    @(31.8590 mm, 28.0840 mm): Yol [GND] F.Cu üzerinde, uzunluk 1.5330 mm
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(1.0000 mm, 1.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
-    @(1.0000 mm, 1.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] B.Cu üzerinde, öncelik 0
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(37.5250 mm, 50.8250 mm): 2 için [OPEN_REQ] U3 ayak F.Cu
-    @(38.7500 mm, 34.4375 mm): 14 için [OPEN_REQ] U1 ayak F.Cu
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+    @(32.0000 mm, 16.0000 mm): Bölge [GND] F.Cu üzerinde, öncelik 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(40.4375 mm, 33.2500 mm): Yol [+3V3] F.Cu üzerinde, uzunluk 0.5000 mm
+    @(37.2500 mm, 34.4375 mm): 11 için [+3V3] U1 ayak F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.4750 mm, 53.3650 mm): 13 için [OPEN_PULSE] U3 ayak F.Cu
+    @(52.1750 mm, 62.0000 mm): 1 için [OPEN_PULSE] R17 ayak F.Cu
 
 ** Found 0 Footprint errors **
 

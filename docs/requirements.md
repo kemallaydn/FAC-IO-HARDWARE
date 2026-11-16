@@ -11,9 +11,9 @@
 
 ## Güvenlik sınırı
 
-- Röle kontakları yalnızca DS-TMG420 bariyer kontrol kartının belgelenmiş düşük gerilimli OPEN/CLOSE komut çiftlerine bağlanacak.
+- Röle kontakları DS-TMG420 bariyer kontrol kartının `OPEN+ / OPEN-` ve `CLOSE+ / CLOSE-` kontrol çiftlerini potansiyelsiz COM/NO kontakla kapatacak. Bariyer girişine karttan gerilim uygulanmayacak. Hikvision kılavuzu bu kontrol çiftlerini doğruluyor; gerilim/akım sınıfı ve tetik süresi vermiyor.
 - Motor, şebeke ve trafik lambası çıkışları kapsam dışıdır.
-- DS-TMG420'ın sahadaki revizyonu, klemens adları, giriş gerilimi/akımı ve kabul edilen darbe süresi üretimden/bağlantıdan önce doğrulanacak.
+- DS-TMG420'ın sahadaki revizyonu ve klemens adları gerçek cihaz üzerinde teyit edilecek. Röle kontak değerleri üretici datasheet'iyle, kabul edilen darbe süresi de prototip testiyle doğrulanacak; tetik girişine dış gerilim enjekte edilmeyecek.
 - CLOSE kontağı sürekli kapalı kalmamalı; darbe sınırı yazılımdan bağımsız donanımla uygulanıp ölçülecek.
 
 ## Tasarım hedefleri

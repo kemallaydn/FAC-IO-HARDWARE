@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/Users/furkan/Projeler/FAC-IO-HARDWARE/hardware/schematic-draft/DRAFT-FAC-IO-Ethernet-2relay.kicad_sch</source>
-    <date>2026-11-15T17:25:33</date>
+    <date>2026-11-16T12:32:32</date>
     <tool>Eeschema 10.0.8</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -25,18 +25,19 @@
   </design>
   <components>
     <comp ref="C1">
-      <value>22uF 25V X7R</value>
-      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <value>TDK C3225X7R1H226M250AC 22uF 50V X7R</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X7R1H226M250AC</datasheet>
       <fields>
-        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
-        <field name="Datasheet"/>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X7R1H226M250AC</field>
         <field name="Description"/>
       </fields>
       <libsource lib="FAC" part="C" description=""/>
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d56323a1-e5ee-42e1-a854-4636d2fe7220</tstamps>
+      <tstamps>14ad4463-8e1c-4598-8202-bbfded616214</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -58,7 +59,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>c838c024-dd67-41e4-bdc4-a0c9b37bf621</tstamps>
+      <tstamps>d12edf16-f1e4-4fe1-87b3-f2938b403972</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -80,7 +81,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>96990052-ef2c-4985-a39e-0f44204d9094</tstamps>
+      <tstamps>aaa80422-d7ba-4b6a-be9c-ddc4c55ce725</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -91,18 +92,19 @@
       </units>
     </comp>
     <comp ref="C4">
-      <value>22uF 6.3V X7R</value>
-      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <value>TDK C3225X7R1H226M250AC 22uF 50V X7R</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X7R1H226M250AC</datasheet>
       <fields>
-        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
-        <field name="Datasheet"/>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X7R1H226M250AC</field>
         <field name="Description"/>
       </fields>
       <libsource lib="FAC" part="C" description=""/>
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d1a0199c-f332-4e03-bc5f-9e92676c900a</tstamps>
+      <tstamps>1046a7ea-3d83-4e2f-b64b-46383610c6dd</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -113,18 +115,19 @@
       </units>
     </comp>
     <comp ref="C5">
-      <value>22uF 6.3V X7R</value>
-      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <value>TDK C3225X7R1H226M250AC 22uF 50V X7R</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <datasheet>https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X7R1H226M250AC</datasheet>
       <fields>
-        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
-        <field name="Datasheet"/>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet">https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3225X7R1H226M250AC</field>
         <field name="Description"/>
       </fields>
       <libsource lib="FAC" part="C" description=""/>
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>7e916f1b-a120-474a-af8f-9f5a84549505</tstamps>
+      <tstamps>6e591037-9073-4a8e-af2c-ff5d6ad4cb1c</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -146,7 +149,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>1fa218bf-bd95-4b4e-ba61-cb18db14ce01</tstamps>
+      <tstamps>11a79de9-4bf5-49b5-9071-db8165a91da8</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -168,7 +171,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>19d7efeb-c600-445b-9fdf-b3f3133c46dc</tstamps>
+      <tstamps>cfea0ea1-6490-423d-a81b-693dff310b95</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -190,7 +193,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>5e9bb29b-febe-4d8f-ba3f-134df0ba581e</tstamps>
+      <tstamps>5436c517-5d5d-418e-bf11-79a8be0f8c27</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -212,7 +215,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>42b70b46-9612-47f6-85de-38506de27159</tstamps>
+      <tstamps>f41724be-e07c-42c7-971b-a67f2159e671</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -234,7 +237,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>045544ea-1312-4153-9286-a1a4a54b18e4</tstamps>
+      <tstamps>7ffdfbb3-b32b-412e-9952-ffdcbb0dcc67</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -256,7 +259,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>c72d15a7-8cc4-464a-a091-6685af7dd084</tstamps>
+      <tstamps>ae81a211-9da4-44a6-9b4b-effac723a74b</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -278,7 +281,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>f99601be-3a73-49d2-b785-6de6b0a905ae</tstamps>
+      <tstamps>4196c21d-4229-40ef-97c0-b488b60af0a3</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -300,7 +303,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>91802370-3ff3-4f36-be9f-b5f4d1a2e0b3</tstamps>
+      <tstamps>5f4e725a-29cd-423e-aa11-c464878c2586</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -322,7 +325,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>ae49273f-320a-4a3b-95c8-ed0e1dc565fc</tstamps>
+      <tstamps>2bcef82a-6878-4fce-a8e4-0c0133a474bf</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -344,7 +347,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a1ff7fc1-2173-41fb-ab02-5549afd8b00c</tstamps>
+      <tstamps>1b0b0caa-eb81-4b07-9451-b142440c86c2</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -366,7 +369,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d531f0aa-e9bf-4bb0-b9c0-0ab097daf869</tstamps>
+      <tstamps>fecc1a1c-6f4a-4097-a60f-4f72bceccbcb</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -388,7 +391,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>b7d28194-0c59-47f1-928c-c51187e57f32</tstamps>
+      <tstamps>204750d4-d5e0-4d75-bcba-f39314686803</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -410,7 +413,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>80d91b59-0912-4ddb-970d-e64bc9d1ef61</tstamps>
+      <tstamps>373d891a-8974-46fa-b76e-fda34444bca6</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -432,7 +435,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>6f69d20d-f220-4c24-a726-5e77bc640e41</tstamps>
+      <tstamps>4c625a2e-e94b-4fd7-b59b-3d89f320789d</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -454,7 +457,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>c17d2656-68ac-40c9-b120-889af7b337da</tstamps>
+      <tstamps>be9da911-7e08-459b-b822-3ae855d63e85</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -476,7 +479,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>809fa490-34df-4db7-a725-42afb9d15da3</tstamps>
+      <tstamps>cd40b191-df42-4c66-ab9f-a25f6d426452</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -498,7 +501,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>08566228-1236-4a7b-acef-77ac804ac294</tstamps>
+      <tstamps>b4a03f29-2437-497a-9804-a95c97a3a004</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -520,7 +523,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>b875ffb8-b50e-41ff-b137-2e125efeb35e</tstamps>
+      <tstamps>e9973827-8573-4563-a3ea-684dcb1c7199</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -542,7 +545,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>57975208-f6d1-4761-a47f-4e00045e8d08</tstamps>
+      <tstamps>d64b0002-e9da-481c-9a10-94ab548b3640</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -564,7 +567,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>e65f6f7e-aaac-47c7-b810-f412c9d6c325</tstamps>
+      <tstamps>fe7431fa-a65f-42f9-a4ca-80e5f7fbabde</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -586,7 +589,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4b2b3f5b-b1f7-4627-860c-a3c6ebe9120f</tstamps>
+      <tstamps>26c4d04d-c727-4681-80aa-4ad78609bcb1</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -608,7 +611,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4b5077cb-853c-4331-8aaf-5e654d39f230</tstamps>
+      <tstamps>e432c418-22ea-422e-b29c-b07917058d03</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -630,7 +633,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>ca39b7d0-92a5-4c2e-974d-13ece4ea8723</tstamps>
+      <tstamps>2874ef91-9193-4a22-8a14-ab42176e004f</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -652,7 +655,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>c03bb990-8d13-47e6-840e-ed5f4345ec9b</tstamps>
+      <tstamps>997a1d47-83d8-4573-a7aa-66a71715713b</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -674,7 +677,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>c283b8f7-de34-4032-936d-51706f0b469b</tstamps>
+      <tstamps>9c0a0aa0-15a1-46ff-9507-a254af484fd2</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -696,7 +699,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d0e00a95-22c6-4417-b7a3-67b5527f5c2e</tstamps>
+      <tstamps>609fce13-c33f-47c2-8b26-00d472d59aff</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -718,7 +721,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>72250445-f570-46dc-b275-14d02b9be512</tstamps>
+      <tstamps>4bd4bf16-bfe6-46d1-8486-746fc1eb240d</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -751,7 +754,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>8a8e7e6a-1bbb-4673-a99a-3df519649cb2</tstamps>
+      <tstamps>364e536d-0d61-4d69-a3a7-631c539010ff</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -773,7 +776,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>cd3fb1da-6b13-492b-804c-8ba2bd58c31e</tstamps>
+      <tstamps>7b1a4963-4525-40ef-bad2-84df1665e426</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -795,7 +798,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d63ea741-c4bc-4567-abe9-a82d7fc5fb48</tstamps>
+      <tstamps>c05b37e9-41b8-4871-9b4a-09b1dc52bd55</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -817,7 +820,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a2fefc77-7bbd-43c6-8baa-876b3bb7968b</tstamps>
+      <tstamps>e6ed39b4-8648-4139-92e4-4c7792752fdc</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -854,7 +857,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>1b50cc8d-b01a-423a-b248-4a22b09396b0</tstamps>
+      <tstamps>1c3f6dad-3845-4f87-8e76-fe7cb227ce31</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -876,7 +879,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>8b90e719-f3a6-4ad8-87be-161d29dfaf77</tstamps>
+      <tstamps>df4c32ef-3990-4159-9caa-66127ac82dd5</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -898,7 +901,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>de9e7b42-4090-4bf9-b78c-235e4d60775e</tstamps>
+      <tstamps>1247660e-4b8a-4270-b9d9-bfe957fd1fd9</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -924,7 +927,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>bd03fd58-308c-471d-b81f-76b107416977</tstamps>
+      <tstamps>c93fe2c8-046b-44f7-94a7-5984eb88a80b</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -950,7 +953,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>f43291fc-f90d-4456-a62b-7f75e8c39158</tstamps>
+      <tstamps>cc3ecfb7-1a9b-4bf9-849c-9d8126cbf876</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -972,7 +975,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>2520c9a3-3da0-45ac-94ee-21d8a210ce8f</tstamps>
+      <tstamps>034df15a-ce7b-47ee-9dc6-42775b4438c0</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -994,7 +997,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>b1143e2a-2760-4e3e-898a-485f6012d853</tstamps>
+      <tstamps>e81b0989-3684-4c81-a164-eb985981c047</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1016,7 +1019,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a2144b6d-49e1-4db9-9931-efe9ca76cd2d</tstamps>
+      <tstamps>f1873997-2798-4ca1-8e71-3599a85e6f5e</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1039,7 +1042,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>e9eedeef-b2de-42fa-bed4-b2d6aa067aed</tstamps>
+      <tstamps>3be0ee49-c836-4c93-a537-2f2b00f61bcb</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1062,7 +1065,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>f2331767-4461-4b36-bcbc-f095f3913b06</tstamps>
+      <tstamps>2d167a4f-7c4b-44d6-be95-6c758469be51</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1084,7 +1087,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>08710270-6e06-48ad-8de0-fc7c73d17214</tstamps>
+      <tstamps>502b83f2-e909-42ef-9123-f643b0096503</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1106,7 +1109,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d00be51f-1376-44a9-b2d5-86d4bf43f21a</tstamps>
+      <tstamps>10526c60-a5a5-4383-ba9b-74e4e015cd68</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1128,7 +1131,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>14f4ee2d-db20-489b-b46d-84979578e71b</tstamps>
+      <tstamps>57203af2-d39e-475f-9d96-24320aa6e7b6</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1150,7 +1153,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a6cb662c-7a74-484e-9b88-4e59635d28da</tstamps>
+      <tstamps>9a22e015-163d-4698-9991-d0015926efca</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1172,7 +1175,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>ce99d452-c7bf-45f9-ba62-914f20c7de6f</tstamps>
+      <tstamps>2bae5c18-0a60-42b9-a9c9-0e97dade5376</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1194,7 +1197,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>6a897340-4223-40f1-a1ea-93855ad8c023</tstamps>
+      <tstamps>29995613-0a94-432c-aa98-a3ee6c1c8c02</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1216,7 +1219,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>8353b805-e60f-4b8b-8ae6-507cb55d8faa</tstamps>
+      <tstamps>2f85ef3f-82bd-47cb-8b7f-26510bf3e03f</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1238,7 +1241,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>442a470f-2fa5-476d-9388-644c7b5876b2</tstamps>
+      <tstamps>368dc8d0-d998-4fe0-b91f-35366e4e97fa</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1260,7 +1263,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>e3a2be07-fdc0-466c-8da0-73cdc219a3bf</tstamps>
+      <tstamps>a3208405-ccd4-4561-b2a4-2c8f084a0890</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1282,7 +1285,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>33183255-e6ac-402f-bc19-a097a8647abf</tstamps>
+      <tstamps>86cb5a3b-b96d-491b-a27b-c8a5a9f59652</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1304,7 +1307,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>9dfc254f-6fa6-4643-81fc-2ffa5a39e7cc</tstamps>
+      <tstamps>4c010047-e21a-4501-a557-9f5d23595b67</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1326,7 +1329,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4a545cd1-86a4-49b5-83fd-f48051075f7f</tstamps>
+      <tstamps>d3912aa1-cd72-45cf-923a-0a3da5f6e0cb</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1348,7 +1351,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4fdd38a9-2813-439b-a5ce-a35244a42c85</tstamps>
+      <tstamps>8da8e1f2-5be9-4699-a2f7-7557470512c5</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1370,7 +1373,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>7eb5d1b2-63fe-445d-994a-bd46f2c31f84</tstamps>
+      <tstamps>8a0bbf2e-4c7d-4a37-868a-f077f53b81c5</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1392,7 +1395,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>73275176-085b-4b7b-a37b-760520e26db6</tstamps>
+      <tstamps>1dbe412a-12f9-449f-96f4-4cf9fd0e8781</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1414,7 +1417,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>44db7752-2fad-4ba9-80ad-329774ebb9b3</tstamps>
+      <tstamps>79d526db-e57f-4ed0-aab1-381ca13bee31</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1436,7 +1439,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>8c791cc6-9a01-4333-bb95-1ae053b5f379</tstamps>
+      <tstamps>d9ad083d-e89c-41cd-82d0-563035221103</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1458,7 +1461,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>57944204-52b8-47e2-8f56-9d33c4131f7c</tstamps>
+      <tstamps>3b7f2800-8165-4da8-a3c0-3b98dcd6a6f7</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1480,7 +1483,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>7cf58f0e-efa0-488b-a6ea-7f0f063d717b</tstamps>
+      <tstamps>9932aaeb-db2b-4c3b-9f6a-7d7d7a03740e</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1502,7 +1505,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>dfac6ea6-2b3e-430e-901b-0e364c732c3e</tstamps>
+      <tstamps>1702a860-a9d4-456f-8c75-397aca018b9e</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1524,7 +1527,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>28da8ef9-528b-4cee-951c-8a8cc69de6db</tstamps>
+      <tstamps>28903f3d-c73b-4ec8-9629-acc2d19c2f2d</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1546,7 +1549,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>ea684fd9-8183-45b6-a1e7-dade768f0f02</tstamps>
+      <tstamps>261ced08-5799-4ddb-973e-d334768c6426</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1568,7 +1571,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>751b4274-a343-4b64-8e31-fd81e9dec42a</tstamps>
+      <tstamps>fe319166-ae07-4ae3-9f66-b1e2c5b359ae</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1590,7 +1593,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>161aa05b-1682-4d9d-8546-6587d6b7a4ee</tstamps>
+      <tstamps>8160fb72-c2df-4e6c-b8aa-895420cf62e9</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1612,7 +1615,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>420ec967-a6d3-4f3b-80cf-459e72a04476</tstamps>
+      <tstamps>d852ec1f-81e7-47b9-81f6-eca904d43c18</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1634,7 +1637,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>f613f8dc-84f6-4a60-a3f3-6a9354234f80</tstamps>
+      <tstamps>ce807f7e-1941-476f-b47b-8db2fa96f4ec</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1656,7 +1659,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>c82c0404-ae73-4b5a-95ef-30cf51a48fdc</tstamps>
+      <tstamps>ffe0adba-d9dd-4417-9a1e-85b86ba47ba0</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1678,7 +1681,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>d72ad494-a819-420c-bdcb-f216a45067ea</tstamps>
+      <tstamps>65cd9f72-584e-4b82-963e-e05d0d3eccdc</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1700,7 +1703,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>593f19c7-119d-473d-809e-21db1cdab68b</tstamps>
+      <tstamps>0a1debfb-c610-444b-bb00-095cc4ee1cbe</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1753,7 +1756,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4a27484e-90d0-498b-b3d9-dbbd70dc88e7</tstamps>
+      <tstamps>f8e6645e-d312-4ac7-9095-32c6046068f9</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1821,7 +1824,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>89feca2c-da64-4667-8260-6a0f8298f87b</tstamps>
+      <tstamps>7acc0cc5-b94b-4c47-9d10-5e28e0008de5</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1857,7 +1860,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>1235f12e-d037-4194-80fc-81bab0c91184</tstamps>
+      <tstamps>0573f670-35af-4b2a-a27a-964ed305ae05</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1883,7 +1886,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>4eccd35e-6725-45de-863b-b356c08fa428</tstamps>
+      <tstamps>d88d4d67-7048-4cd2-b2f6-331957d6c7a2</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1906,7 +1909,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>2e81f5d3-6bea-4332-9c0d-4e972a3bf591</tstamps>
+      <tstamps>bdafe7f3-05bd-4a76-b9af-b2a64d61f6b4</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1929,7 +1932,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>cc97d7cc-b44d-4d5a-a528-2a1916bf9513</tstamps>
+      <tstamps>a6528bc0-8d06-4d2d-a206-be0e07fa1a0c</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1951,7 +1954,7 @@
       <property name="Sheetname" value="Kök"/>
       <property name="Sheetfile" value="DRAFT-FAC-IO-Ethernet-2relay.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>8df27d50-4853-4982-8d57-e7d6cdf38655</tstamps>
+      <tstamps>c73bc583-05e2-42ac-bc98-3d150d48d6af</tstamps>
       <units>
         <unit name="A">
           <pins>
